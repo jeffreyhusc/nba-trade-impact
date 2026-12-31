@@ -1,0 +1,7 @@
+scope,model,raw_auc
+All,Compact,0.7643192488262911
+All,expected_change,0.7602503912363068
+All,predicted_change,0.7546165884194053
+Isolated,Compact,0.755082284607938
+Isolated,expected_change,0.7541142303969022
+Isolated,predicted_change,0.7492739593417231
