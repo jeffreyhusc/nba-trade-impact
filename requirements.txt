@@ -1,0 +1,7 @@
+pandas==2.3.3
+beautifulsoup4==4.12.2
+matplotlib==3.9.4
+numpy>=1.23.5
+scikit-learn>=1.2.2,<1.8
+scipy>=1.9
+threadpoolctl>=3.1
