@@ -1,0 +1,44 @@
+date,team,incoming,outgoing,pre_wins,pre_margin,post_wins,post_margin,margin_change,other_trade_in_window
+2024-12-15,BKN,De’Anthony Melton | Reece Beekman,Dennis Schröder,4,-6.1,3,-9.5,-3.4,1
+2024-12-15,GSW,Dennis Schröder,De’Anthony Melton | Reece Beekman,3,-3.4,4,-6.1,-2.7,0
+2024-12-15,IND,Thomas Bryant,,5,-1.7,7,4.5,6.2,0
+2024-12-15,MIA,,Thomas Bryant,7,6.4,4,-4.3,-10.7,0
+2024-12-29,BKN,D’Angelo Russell | Maxwell Lewis,Dorian Finney-Smith | Shake Milton,3,-8.9,2,-13.4,-4.5,1
+2024-12-29,LAL,Dorian Finney-Smith | Shake Milton,D’Angelo Russell | Maxwell Lewis,6,-1.2,5,-1.7,-0.5,0
+2025-01-15,CHA,Josh Okogie,Nick Richards,1,-6.4,3,-2.6,3.8,0
+2025-01-15,PHX,Nick Richards,Josh Okogie,4,-1.9,6,1.7,3.6,0
+2025-02-01,LAC,Drew Eubanks | Patty Mills,Mo Bamba | P.J. Tucker,7,13,4,-2.9,-15.9,1
+2025-02-01,UTA,Mo Bamba | P.J. Tucker,Drew Eubanks | Patty Mills,1,-11.1,3,-5.3,5.8,1
+2025-02-02,CHI,Zach Collins | Tre Jones | Kevin Huerter,Zach LaVine,3,-5.7,3,-5.8,-0.1,0
+2025-02-02,DAL,Anthony Davis | Max Christie,Luka Dončić | Maxi Kleber | Markieff Morris,4,-2.1,6,0.7,2.8,1
+2025-02-02,LAL,Luka Dončić | Maxi Kleber | Markieff Morris,Anthony Davis | Max Christie | Jalen Hood-Schifino,8,9.5,8,9.2,-0.3,0
+2025-02-02,SAC,Zach LaVine | Sidy Cissoko,De’Aaron Fox | Jordan McLaughlin | Kevin Huerter,5,-4.1,6,1.9,6.0,1
+2025-02-02,SAS,De’Aaron Fox | Jordan McLaughlin,Sidy Cissoko | Zach Collins | Tre Jones,3,-5.1,3,-5.1,0.0,1
+2025-02-02,UTA,Jalen Hood-Schifino,,2,-8.9,3,-5.3,3.6,1
+2025-02-04,DAL,Caleb Martin,Quentin Grimes,4,-4.5,6,-0.6,3.9,1
+2025-02-04,PHI,Quentin Grimes,Caleb Martin,4,-3.7,1,-8.7,-5.0,1
+2025-02-05,NOP,,Daniel Theis,4,-4.2,5,-2.8,1.4,1
+2025-02-05,OKC,Daniel Theis,,7,12.3,8,11.1,-1.2,0
+2025-02-05,SAC,Jonas Valančiūnas,Sidy Cissoko,5,-4.4,7,7,11.4,1
+2025-02-05,WAS,Sidy Cissoko,Jonas Valančiūnas,2,-15.3,2,-6.4,8.9,1
+2025-02-06,ATL,Terance Mann | Bones Hyland | Caris LeVert | Georges Niang,Cody Zeller | Bogdan Bogdanović | De’Andre Hunter,1,-8.3,5,-1.1,7.2,0
+2025-02-06,BOS,,Jaden Springer,7,7.1,8,9.1,2.0,0
+2025-02-06,CHA,Jusuf Nurkić,Cody Martin | Vasilije Micić,2,-3.8,2,-18.2,-14.4,0
+2025-02-06,CLE,De’Andre Hunter,Caris LeVert | Georges Niang,6,11.8,10,18.3,6.5,0
+2025-02-06,DET,Lindy Waters III | Dennis Schröder,,4,-0.6,9,13.6,14.2,0
+2025-02-06,GSW,Jimmy Butler,Andrew Wiggins | Kyle Anderson | Lindy Waters III | Dennis Schröder,5,-2.8,8,13.9,16.7,0
+2025-02-06,HOU,Jaden Springer | Cody Zeller,,5,0.1,5,-1,-1.1,0
+2025-02-06,IND,,James Wiseman,7,3.4,6,5,1.6,0
+2025-02-06,LAC,MarJon Beauchamp | Bogdan Bogdanović,Kevin Porter Jr. | Terance Mann | Bones Hyland,5,1,4,-0.2,-1.2,1
+2025-02-06,MEM,Marvin Bagley III | Johnny Davis,Marcus Smart | Jake LaRavia,9,10.4,3,-4.1,-14.5,0
+2025-02-06,MIA,Andrew Wiggins | Kyle Anderson | Davion Mitchell,Jimmy Butler | Josh Richardson,5,-4.2,3,-4,0.2,0
+2025-02-06,MIL,Kevin Porter Jr. | Kyle Kuzma | Jericho Sims,MarJon Beauchamp | Khris Middleton | AJ Johnson | Delon Wright,5,-0.5,7,2.8,3.3,0
+2025-02-06,NOP,Bruce Brown | Kelly Olynyk,Brandon Ingram,3,-7.3,5,-2.8,4.5,1
+2025-02-06,NYK,Delon Wright,Jericho Sims,8,6.8,6,-6.3,-13.1,0
+2025-02-06,PHI,Jared Butler,Reggie Jackson | KJ Martin,5,-2.3,1,-9.7,-7.4,1
+2025-02-06,PHX,Cody Martin | Vasilije Micić,Jusuf Nurkić,5,-2.1,3,-4.3,-2.2,0
+2025-02-06,SAC,Jake LaRavia,Colby Jones | Alex Len,5,-4.8,7,7,11.8,1
+2025-02-06,SAS,Patrick Baldwin Jr.,,3,-7.7,3,-4.3,3.4,1
+2025-02-06,TOR,James Wiseman | P.J. Tucker | Brandon Ingram,Davion Mitchell | Bruce Brown | Kelly Olynyk,6,1.1,3,-6.8,-7.9,0
+2025-02-06,UTA,Josh Richardson | KJ Martin,P.J. Tucker,2,-8.3,3,-7.1,1.2,1
+2025-02-06,WAS,Reggie Jackson | Khris Middleton | AJ Johnson | Marcus Smart | Colby Jones | Alex Len,Jared Butler | Kyle Kuzma | Patrick Baldwin Jr. | Marvin Bagley III | Johnny Davis,3,-12.8,2,-6.4,6.4,1
