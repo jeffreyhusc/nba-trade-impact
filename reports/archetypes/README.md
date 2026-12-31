@@ -1,0 +1,19 @@
+# Trade archetypes and adjustment
+
+## Discovery
+
+A row represents one team on one trade date. Opposite sides can receive different labels. [Assignments](assignments.csv) cover 506 rows. Standardization and K-means used only 152 observations from 2010–11 through 2014–15. Inputs were incoming and outgoing player counts, incoming and outgoing availability-adjusted pre-trade minutes per game, the star-value gap and the age gap from [V2](../v2/README.md). Counts and minutes both emphasize trade scale. They omit unlinked rights and pick values. Centroid labels are descriptions of typical packages, not front-office intentions.
+
+[Selection](selection.csv) compares k = 2–7 using silhouette and median adjusted Rand agreement with 40 refits on random 80% discovery subsamples. Two sizes had the clearest separation (0.367). Four groups had the highest silhouette among k ≥ 3 (0.306), good stability (0.912) and distinguished gaining versus losing rotation minutes. Five groups were slightly more stable but less separated. [Profiles](profiles.csv) report means and counts by period. Neither broad size group reliably exceeded the forecast. Outcomes played no part in assigning clusters.
+
+## Team results
+
+The ten later seasons include 354 test dates. Nine lacked 20 subsequent regular-season games. All three phases in [windows](windows.csv) use the same 345 team dates. The V2 baseline is refitted for each season and phase on prior-season controls with ten previous and twenty subsequent games free of recorded team trades. Predictions use only pre-trade context. Excess is actual minus forecast average scoring margin. The overall estimate weights phases by game count. The original ten-game figure uses the earlier V2 population and baseline. Do not mix that figure with these phase results.
+
+[Summary](summary.csv) provides means, medians, positive shares, positive-season counts and 95% percentile intervals from 10,000 season resamples of fixed results. [Season means](seasons.csv) weight each team date equally within the season. Overall means weight team dates, so thin seasons can have little influence. Some cells have only one observation. Isolated windows have no other team trade date from the tenth preceding game through the twentieth later one. Played requires a newcomer with positive minutes. These are retrospective subgroups. [Control errors](control_check.csv) average +0.30 points/game over 20 games, larger than the small positive mean for additions. Intervals omit baseline bias, cluster selection and multiple comparisons.
+
+## Adjustment
+
+- [Arrivals](arrivals.csv) track 555 incoming player transactions. Among 276 with at least 100 pre-trade minutes and 50 minutes per five-appearance block, mean Game Score per 36 minutes was 12.22 before the trade, 12.66 in appearances 1–5 and 12.56 in appearances 6–10. Appearances require positive recorded minutes within the first 20 team games. This favors rotation players who stayed available.
+- [Shared games](shared_games.csv) require a newcomer and at least three of the five highest-minute returning players from the previous ten games to log at least ten minutes each. Returning means not included in the outgoing package. Box scores cannot identify shared possessions, practice, prior relationships or actual lineup minutes. Newcomers and returning players can vary by game.
+- [Paired team windows](shared_pairs.csv) compare the first five and next five qualifying games within 20, subtracting the applicable calendar phase's no-trade forecast from each game. [Shared results](shared_summary.csv) include the same teams' first and next five calendar games. Among 193 qualifying team dates the shift was +1.23 points per game versus +1.52 by calendar. The paired difference was −0.29 (95% interval −1.11 to +0.46). Player availability, minutes, opponent selection and subsequent moves can affect these comparisons. The data do not isolate a chemistry effect.
