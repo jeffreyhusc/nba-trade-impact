@@ -1,0 +1,507 @@
+season,date,team,deal_ids,incoming,incoming_count,incoming_with_stats,incoming_ppg_sum,outgoing,outgoing_count,outgoing_with_stats,outgoing_ppg_sum,pre_wins,pre_margin,post_wins,post_margin,margin_change,other_trade_in_window
+2011,2010-11-20,NOP,2010-11-20-00,David Andersen | Marcus Banks | Jarrett Jack,3,3,17.86013986,Jerryd Bayless | Peja Stojaković,2,2,12.04545455,9,7.7,4,-1.7,-9.4,0
+2011,2010-11-20,TOR,2010-11-20-00,Jerryd Bayless | Peja Stojaković,2,2,12.04545455,David Andersen | Marcus Banks | Jarrett Jack,3,3,17.86013986,3,-4.9,4,-3,1.9,0
+2011,2010-12-15,BKN,2010-12-15-00,Sasha Vujačić,1,1,1.818181818,Terrence Williams | Joe Smith,2,2,7.2,1,-10,4,-5.7,4.3,0
+2011,2010-12-15,HOU,2010-12-15-00|2010-12-15-01,Terrence Williams,1,1,6.7,Jermaine Taylor,1,1,4.875,6,4,6,2.4,-1.6,0
+2011,2010-12-15,LAL,2010-12-15-00,Joe Smith,1,1,0.5,Sasha Vujačić,1,1,1.818181818,5,3.7,6,0.1,-3.6,0
+2011,2010-12-15,SAC,2010-12-15-01,Jermaine Taylor,1,1,4.875,,0,0,0,1,-10,3,-3.5,6.5,0
+2011,2010-12-18,ORL,2010-12-18-00|2010-12-18-01,Gilbert Arenas | Earl Clark | Jason Richardson | Hedo Türkoğlu,4,4,49.30793651,Rashard Lewis | Vince Carter | Marcin Gortat | Mickaël Piétrus,4,4,37.98057416,5,0.3,8,9.9,9.6,0
+2011,2010-12-18,PHX,2010-12-18-01,Vince Carter | Marcin Gortat | Mickaël Piétrus,3,3,25.82057416,Earl Clark | Jason Richardson | Hedo Türkoğlu,3,3,32.02222222,5,0.5,3,-4.4,-4.9,0
+2011,2010-12-18,WAS,2010-12-18-00,Rashard Lewis,1,1,12.16,Gilbert Arenas,1,1,17.28571429,1,-10.4,3,-0.8,9.6,0
+2011,2011-01-24,DAL,2011-01-24-01,,0,0,0,Alexis Ajinça,1,1,2.9,3,-6.4,9,6.6,13,0
+2011,2011-01-24,TOR,2011-01-24-01,Alexis Ajinça,1,1,2.9,,0,0,0,2,-8.1,2,-7.8,0.3,0
+2011,2011-02-22,CHI,2011-02-22-01,,0,0,0,James Johnson,1,1,3.230769231,8,7.6,8,8.4,0.8,0
+2011,2011-02-22,DEN,2011-02-22-00,Kosta Koufos | Wilson Chandler | Raymond Felton | Danilo Gallinari | Timofey Mozgov,5,5,56.12916876,Carmelo Anthony | Renaldo Balkman | Chauncey Billups | Anthony Carter | Shelden Williams,5,5,50.82201681,4,-1.7,8,13.4,15.1,0
+2011,2011-02-22,MIN,2011-02-22-00,Eddy Curry | Anthony Randolph,2,1,,Kosta Koufos | Corey Brewer,2,2,11.34294872,3,-6.3,4,0.6,6.9,0
+2011,2011-02-22,NYK,2011-02-22-00,Carmelo Anthony | Renaldo Balkman | Chauncey Billups | Anthony Carter | Shelden Williams | Corey Brewer,6,6,59.44701681,Wilson Chandler | Raymond Felton | Danilo Gallinari | Timofey Mozgov | Eddy Curry | Anthony Randolph,6,5,,5,0.7,6,3.3,2.6,0
+2011,2011-02-22,TOR,2011-02-22-01,James Johnson,1,1,3.230769231,,0,0,0,2,-7.3,3,-5,2.3,0
+2011,2011-02-23,ATL,2011-02-23-02,Hilton Armstrong | Kirk Hinrich,2,2,12.94054878,Mike Bibby | Jordan Crawford | Maurice Evans,3,3,18.04844225,5,-3.8,5,-0.2,3.6,0
+2011,2011-02-23,BKN,2011-02-23-00|2011-02-23-03,Deron Williams | Dan Gadzuric | Brandan Wright,3,3,28.07569632,Derrick Favors | Devin Harris | Troy Murphy,3,3,24.93320106,3,-7.1,5,-2.1,5,0
+2011,2011-02-23,GSW,2011-02-23-03,Troy Murphy,1,1,3.611111111,Dan Gadzuric | Brandan Wright,2,2,6.773809524,7,0.2,4,-0.4,-0.6,0
+2011,2011-02-23,NOP,2011-02-23-01,Carl Landry,1,1,11.90566038,Marcus Thornton,1,1,7.804347826,2,-4.8,5,0.3,5.1,0
+2011,2011-02-23,SAC,2011-02-23-01,Marcus Thornton,1,1,7.804347826,Carl Landry,1,1,11.90566038,2,-8,2,-7.9,0.1,1
+2011,2011-02-23,UTA,2011-02-23-00,Derrick Favors | Devin Harris,2,2,21.32208995,Deron Williams,1,1,21.30188679,3,-4.2,4,-4.7,-0.5,0
+2011,2011-02-23,WAS,2011-02-23-02,Mike Bibby | Jordan Crawford | Maurice Evans,3,3,18.04844225,Hilton Armstrong | Kirk Hinrich,2,2,12.94054878,2,-9.3,1,-13.6,-4.3,0
+2011,2011-02-24,BOS,2011-02-24-00|2011-02-24-01|2011-02-24-10,Jeff Green | Nenad Krstić,2,2,22.77941815,Semih Erden | Luke Harangody | Kendrick Perkins | Nate Robinson | Marquis Daniels,5,5,26.13921175,6,3.6,7,6,2.4,0
+2011,2011-02-24,CHA,2011-02-24-02|2011-02-24-11,Dante Cunningham | Sean Marks | Joel Przybilla | Morris Peterson | D.J. White,5,5,12.22343321,Gerald Wallace | Nazr Mohammed,2,2,22.85906863,5,1.1,3,-10.2,-11.3,0
+2011,2011-02-24,CLE,2011-02-24-00|2011-02-24-06,Semih Erden | Luke Harangody | Baron Davis,3,3,19.14126336,Jamario Moon | Mo Williams,2,2,17.975,2,-6.5,3,-10.6,-4.1,0
+2011,2011-02-24,HOU,2011-02-24-08|2011-02-24-09,Goran Dragić | DeMarre Carroll | Hasheem Thabeet,3,3,9.960515873,Aaron Brooks | Shane Battier | Ish Smith,3,3,22.85821108,6,1.5,7,7.6,6.1,0
+2011,2011-02-24,LAC,2011-02-24-06,Jamario Moon | Mo Williams,2,2,17.975,Baron Davis,1,1,12.8372093,2,-8.9,5,-1.3,7.6,0
+2011,2011-02-24,MEM,2011-02-24-09,Shane Battier | Ish Smith,2,2,11.26997579,DeMarre Carroll | Hasheem Thabeet,2,2,2.606349206,7,3.6,5,0.4,-3.2,0
+2011,2011-02-24,OKC,2011-02-24-01|2011-02-24-11,Kendrick Perkins | Nate Robinson | Nazr Mohammed,3,3,21.55944742,Jeff Green | Nenad Krstić | Morris Peterson | D.J. White,4,4,26.60550511,6,6.7,7,6.5,-0.2,0
+2011,2011-02-24,PHX,2011-02-24-08,Aaron Brooks,1,1,11.58823529,Goran Dragić,1,1,7.354166667,7,5.9,5,-2.2,-8.1,0
+2011,2011-02-24,POR,2011-02-24-02,Gerald Wallace,1,1,15.60416667,Dante Cunningham | Sean Marks | Joel Przybilla,3,3,8.397346258,7,2,6,0.9,-1.1,0
+2011,2011-02-24,SAC,2011-02-24-10,Marquis Daniels,1,1,5.530612245,,0,0,0,2,-8,2,-7.9,0.1,1
+2012,2012-03-13,GSW,2012-03-13-00,Andrew Bogut | Stephen Jackson,2,2,21.87179487,Kwame Brown | Monta Ellis | Ekpe Udoh,3,3,33.77856804,6,-1.2,2,-7,-5.8,1
+2012,2012-03-13,MIL,2012-03-13-00,Kwame Brown | Monta Ellis | Ekpe Udoh,3,3,33.77856804,Andrew Bogut | Stephen Jackson,2,2,21.87179487,5,-2.6,6,8.2,10.8,0
+2012,2012-03-15,BKN,2012-03-15-09,Gerald Wallace,1,1,13.26190476,Mehmet Okur | Shawne Williams,2,2,12.16705882,5,-4.4,4,-3.5,0.9,0
+2012,2012-03-15,CLE,2012-03-15-06,Jason Kapono | Luke Walton,2,2,3.333333333,Christian Eyenga | Ramon Sessions,2,2,11.98780488,3,-5.3,1,-16.8,-11.5,0
+2012,2012-03-15,DEN,2012-03-15-10,JaVale McGee | Ronny Turiaf,2,2,13.35365854,Nenê,1,1,13.42857143,6,1.6,5,-2.5,-4.1,0
+2012,2012-03-15,GSW,2012-03-15-05,T.J. Ford | Richard Jefferson,2,2,12.88675958,Stephen Jackson,1,1,10.53846154,5,0.3,2,-7,-7.3,1
+2012,2012-03-15,HOU,2012-03-15-04|2012-03-15-11,Derek Fisher | Marcus Camby,2,2,9.660465116,Jordan Hill | Jonny Flynn | Hasheem Thabeet,3,3,9.594886364,4,-3.9,5,2.1,6,0
+2012,2012-03-15,IND,2012-03-15-03,Leandro Barbosa,1,1,12.19047619,,0,0,0,6,5.9,5,-0.1,-6,0
+2012,2012-03-15,LAC,2012-03-15-10,Nick Young,1,1,16.625,Brian Cook,1,1,1.9375,4,0.6,7,2,1.4,0
+2012,2012-03-15,LAL,2012-03-15-04|2012-03-15-06,Jordan Hill | Christian Eyenga | Ramon Sessions,3,3,17.01905488,Derek Fisher | Jason Kapono | Luke Walton,3,3,9.19379845,7,3.1,6,2,-1.1,0
+2012,2012-03-15,MEM,2012-03-15-02,,0,0,0,Sam Young,1,1,3.523809524,7,5,5,-1.4,-6.4,0
+2012,2012-03-15,PHI,2012-03-15-02,Sam Young,1,1,3.523809524,,0,0,0,5,7.2,4,-0.1,-7.3,0
+2012,2012-03-15,POR,2012-03-15-09|2012-03-15-11,Mehmet Okur | Shawne Williams | Jonny Flynn | Hasheem Thabeet,4,4,16.73069519,Gerald Wallace | Marcus Camby,2,2,17.06190476,3,-6.1,5,-3,3.1,0
+2012,2012-03-15,SAS,2012-03-15-05,Stephen Jackson,1,1,10.53846154,T.J. Ford | Richard Jefferson,2,2,12.88675958,6,2.4,9,11.1,8.7,0
+2012,2012-03-15,TOR,2012-03-15-03,,0,0,0,Leandro Barbosa,1,1,12.19047619,4,-0.4,4,-2.7,-2.3,0
+2012,2012-03-15,WAS,2012-03-15-10,Nenê | Brian Cook,2,2,15.36607143,JaVale McGee | Ronny Turiaf | Nick Young,3,3,29.97865854,2,-7.9,2,-0.9,7,0
+2013,2013-01-22,CLE,2013-01-22-01,Wayne Ellington | Josh Selby | Marreese Speights,3,3,14,Jon Leuer,1,1,2.444444444,3,-5.8,5,0.1,5.9,0
+2013,2013-01-22,MEM,2013-01-22-01,Jon Leuer,1,1,2.444444444,Wayne Ellington | Josh Selby | Marreese Speights,3,3,14,6,0.3,6,3,2.7,1
+2013,2013-01-30,DET,2013-01-30-00,José Calderón,1,1,11.11111111,Austin Daye | Tayshaun Prince,2,2,16.79444444,4,-2.9,5,-0.1,2.8,0
+2013,2013-01-30,MEM,2013-01-30-00,Austin Daye | Tayshaun Prince | Ed Davis,3,3,26.52777778,Rudy Gay | Hamed Haddadi,2,2,18.36813187,5,-1.8,7,3.1,4.9,1
+2013,2013-01-30,TOR,2013-01-30-00,Rudy Gay | Hamed Haddadi,2,2,18.36813187,José Calderón | Ed Davis,2,2,20.84444444,3,-1.9,7,3,4.9,1
+2013,2013-02-20,HOU,2013-02-20-01,Francisco García | Tyler Honeycutt | Thomas Robinson,3,3,10.88202614,Cole Aldrich | Toney Douglas | Patrick Patterson,3,3,21.38399189,6,9.7,6,8.4,-1.3,1
+2013,2013-02-20,SAC,2013-02-20-01,Cole Aldrich | Toney Douglas | Patrick Patterson,3,3,21.38399189,Francisco García | Tyler Honeycutt | Thomas Robinson,3,3,10.88202614,3,-9,3,-1.3,7.7,0
+2013,2013-02-21,ATL,2013-02-21-09|2013-02-21-10,Jeremy Tyler | Dahntay Jones,2,2,4.58,Anthony Morrow,1,1,5.208333333,5,0.6,5,0.8,0.2,0
+2013,2013-02-21,BOS,2013-02-21-00,Jordan Crawford,1,1,13.20930233,Leandro Barbosa | Jason Collins,2,2,6.400152439,7,4,7,3.1,-0.9,0
+2013,2013-02-21,CHA,2013-02-21-04,Josh McRoberts,1,1,3.87804878,Hakim Warrick,1,1,6.928571429,2,-10.2,1,-18.3,-8.1,0
+2013,2013-02-21,DAL,2013-02-21-10,Anthony Morrow,1,1,5.208333333,Dahntay Jones,1,1,3.48,6,6.4,6,0.1,-6.3,0
+2013,2013-02-21,GSW,2013-02-21-03|2013-02-21-09,,0,0,0,Charles Jenkins | Jeremy Tyler,2,2,2.823404255,4,-6,4,-2.8,3.2,0
+2013,2013-02-21,HOU,2013-02-21-11,,0,0,0,Marcus Morris,1,1,8.611111111,6,8.7,6,8.4,-0.3,1
+2013,2013-02-21,MEM,2013-02-21-08,Dexter Pittman,1,1,1.5,,0,0,0,7,2.8,9,7.9,5.1,1
+2013,2013-02-21,MIA,2013-02-21-08,,0,0,0,Dexter Pittman,1,1,1.5,9,10.1,10,11,0.9,0
+2013,2013-02-21,MIL,2013-02-21-07,Gustavo Ayón | J.J. Redick | Ish Smith,3,3,21.03925065,Tobias Harris | Doron Lamb | Beno Udrih,3,3,14.99203695,2,-5.9,6,-0.8,5.1,0
+2013,2013-02-21,NYK,2013-02-21-06,,0,0,0,Ronnie Brewer,1,1,3.608695652,6,2.5,6,2.4,-0.1,0
+2013,2013-02-21,OKC,2013-02-21-05|2013-02-21-06,Ronnie Brewer,1,1,3.608695652,Eric Maynor,1,1,2.810810811,5,7.6,8,13.3,5.7,0
+2013,2013-02-21,ORL,2013-02-21-04|2013-02-21-07,Hakim Warrick | Tobias Harris | Doron Lamb | Beno Udrih,4,4,21.92060838,Josh McRoberts | Gustavo Ayón | J.J. Redick | Ish Smith,4,4,24.91729943,1,-13,3,-9.3,3.7,0
+2013,2013-02-21,PHI,2013-02-21-03,Charles Jenkins,1,1,1.723404255,,0,0,0,5,1.4,1,-8.7,-10.1,0
+2013,2013-02-21,PHX,2013-02-21-02|2013-02-21-11,Hamed Haddadi | Marcus Morris,2,2,9.764957265,Sebastian Telfair,1,1,5.97826087,3,-9.8,4,-10.4,-0.6,0
+2013,2013-02-21,POR,2013-02-21-05,Eric Maynor,1,1,2.810810811,,0,0,0,3,-7.9,5,6.4,14.3,0
+2013,2013-02-21,TOR,2013-02-21-02,Sebastian Telfair,1,1,5.97826087,Hamed Haddadi,1,1,1.153846154,6,2.7,3,-3.7,-6.4,1
+2013,2013-02-21,WAS,2013-02-21-00,Leandro Barbosa | Jason Collins,2,2,6.400152439,Jordan Crawford,1,1,13.20930233,4,-0.3,5,-0.2,0.1,0
+2014,2013-11-26,MIN,2013-11-26-00,Luc Mbah a Moute,1,1,4.444444444,Derrick Williams,1,1,4.909090909,4,6.1,5,1,-5.1,0
+2014,2013-11-26,SAC,2013-11-26-00,Derrick Williams,1,1,4.909090909,Luc Mbah a Moute,1,1,4.444444444,3,-3.1,3,-1.4,1.7,1
+2014,2013-12-09,SAC,2013-12-09-05,Quincy Acy | Rudy Gay | Aaron Gray,3,3,23.40873016,Chuck Hayes | Patrick Patterson | John Salmons | Greivis Vásquez,4,4,24.61478758,3,-2.2,3,-7,-4.8,1
+2014,2013-12-09,TOR,2013-12-09-05,Chuck Hayes | Patrick Patterson | John Salmons | Greivis Vásquez,4,4,24.61478758,Quincy Acy | Rudy Gay | Aaron Gray,3,3,23.40873016,3,-3.5,7,4.2,7.7,0
+2014,2014-01-06,CHI,2014-01-06-07,Andrew Bynum,1,1,8.416666667,Luol Deng,1,1,19.04347826,5,0,7,2.7,2.7,1
+2014,2014-01-06,CLE,2014-01-06-07,Luol Deng,1,1,19.04347826,Andrew Bynum,1,1,8.416666667,2,-6.5,5,-2.7,3.8,0
+2014,2014-01-07,BOS,2014-01-07-03,Jerryd Bayless | Ryan Gomes,2,2,9.264516129,Courtney Lee,1,1,7.366666667,3,-6.3,2,-5.1,1.2,1
+2014,2014-01-07,MEM,2014-01-07-03,Courtney Lee,1,1,7.366666667,Jerryd Bayless,1,1,8.064516129,5,4.2,9,6.4,2.2,0
+2014,2014-01-07,OKC,2014-01-07-03,,0,0,0,Ryan Gomes,1,1,1.2,7,10.4,8,7.7,-2.7,0
+2014,2014-01-15,BOS,2014-01-15-05,Joel Anthony,1,1,0.5,MarShon Brooks | Jordan Crawford,2,2,16.84358974,1,-9.5,3,-4.8,4.7,1
+2014,2014-01-15,GSW,2014-01-15-05,MarShon Brooks | Jordan Crawford,2,2,16.84358974,Toney Douglas,1,1,3.666666667,9,9.3,5,3,-6.3,0
+2014,2014-01-15,MIA,2014-01-15-05,Toney Douglas,1,1,3.666666667,Joel Anthony,1,1,0.5,6,1.7,8,5,3.3,0
+2014,2014-01-21,BKN,2014-01-21-01|2014-01-21-02,Marquis Teague,1,1,2.368421053,Tornike Shengelia | Tyshawn Taylor,2,2,5.340153453,7,1.6,6,1.2,-0.4,0
+2014,2014-01-21,CHI,2014-01-21-01,Tornike Shengelia,1,1,1.470588235,Marquis Teague,1,1,2.368421053,8,5.2,5,-4.1,-9.3,1
+2014,2014-01-21,NOP,2014-01-21-02,Tyshawn Taylor,1,1,3.869565217,,0,0,0,2,-7.5,6,0.5,8,0
+2014,2014-02-19,BKN,2014-02-19-03,Marcus Thornton,1,1,8.326086957,Reggie Evans | Jason Terry,2,2,7.242857143,5,-0.5,7,2.4,2.9,0
+2014,2014-02-19,GSW,2014-02-19-02,Steve Blake,1,1,9.481481481,Kent Bazemore | MarShon Brooks,2,2,4.88368984,5,6.3,8,5.7,-0.6,0
+2014,2014-02-19,LAL,2014-02-19-02,Kent Bazemore | MarShon Brooks,2,2,4.88368984,Steve Blake,1,1,9.481481481,2,-5,4,-7.6,-2.6,0
+2014,2014-02-19,SAC,2014-02-19-03,Reggie Evans | Jason Terry,2,2,7.242857143,Marcus Thornton,1,1,8.326086957,3,-1,4,-3.6,-2.6,1
+2014,2014-02-20,ATL,2014-02-20-06,Antawn Jamison,1,1,3.818181818,,0,0,0,2,-4.4,3,-5.5,-1.1,0
+2014,2014-02-20,CHA,2014-02-20-01,Gary Neal | Luke Ridnour,2,2,15.75555556,Jeff Adrien | Ramon Sessions,2,2,12.78909091,6,5.2,6,-0.9,-6.1,0
+2014,2014-02-20,CLE,2014-02-20-03,Spencer Hawes,1,1,12.98113208,Earl Clark | Henry Sims,2,2,7.4,6,-1.2,3,-4.1,-2.9,0
+2014,2014-02-20,DEN,2014-02-20-00|2014-02-20-07,Jan Veselý | Aaron Brooks,2,2,10.10500352,Andre Miller | Jordan Hamilton,2,2,12.68717949,3,-10.9,2,-7.8,3.1,0
+2014,2014-02-20,HOU,2014-02-20-07,Jordan Hamilton,1,1,6.820512821,Aaron Brooks,1,1,6.953488372,8,6.9,7,4.3,-2.6,0
+2014,2014-02-20,IND,2014-02-20-04,Lavoy Allen | Evan Turner,2,2,22.54575163,Danny Granger,1,1,8.344827586,6,4.8,6,-0.7,-5.5,0
+2014,2014-02-20,LAC,2014-02-20-05|2014-02-20-06,,0,0,0,Byron Mullens | Antawn Jamison,2,2,6.2996633,6,7.9,9,13.2,5.3,0
+2014,2014-02-20,MIA,2014-02-20-02,,0,0,0,Roger Mason,1,1,2.96,8,4,5,4.1,0.1,0
+2014,2014-02-20,MIL,2014-02-20-01,Jeff Adrien | Ramon Sessions,2,2,12.78909091,Gary Neal | Luke Ridnour,2,2,15.75555556,2,-8.6,3,-1.1,7.5,0
+2014,2014-02-20,PHI,2014-02-20-00|2014-02-20-03|2014-02-20-04|2014-02-20-05,Eric Maynor | Earl Clark | Henry Sims | Danny Granger | Byron Mullens,5,5,20.48717863,Spencer Hawes | Lavoy Allen | Evan Turner,3,3,35.52688371,1,-19,0,-15.5,3.5,0
+2014,2014-02-20,SAC,2014-02-20-02,Roger Mason,1,1,2.96,,0,0,0,3,-1.2,4,-3.6,-2.4,1
+2014,2014-02-20,SAS,2014-02-20-08,Austin Daye,1,1,1,Nando De Colo,1,1,4.307692308,7,1.1,9,11.4,10.3,0
+2014,2014-02-20,TOR,2014-02-20-08,Nando De Colo,1,1,4.307692308,Austin Daye,1,1,1,6,5.2,8,7.1,1.9,0
+2014,2014-02-20,WAS,2014-02-20-00,Andre Miller,1,1,5.866666667,Jan Veselý | Eric Maynor,2,2,5.412384717,4,2.1,7,3.9,1.8,0
+2015,2014-12-10,BKN,2014-12-10-03,Brandon Davies,1,1,6.3,Jorge Gutiérrez | Andrei Kirilenko,2,2,2.206349206,4,-7.4,6,1.7,9.1,0
+2015,2014-12-10,PHI,2014-12-10-03,Jorge Gutiérrez | Andrei Kirilenko,2,2,2.206349206,Brandon Davies,1,1,6.3,2,-7.3,2,-14.1,-6.8,1
+2015,2014-12-18,BOS,2014-12-18-02,Jae Crowder | Jameer Nelson | Brandan Wright,3,3,19.63568438,Dwight Powell | Rajon Rondo,2,2,10.07272727,5,2.5,3,-2.2,-4.7,0
+2015,2014-12-18,DAL,2014-12-18-02,Dwight Powell | Rajon Rondo,2,2,10.07272727,Jae Crowder | Jameer Nelson | Brandan Wright,3,3,19.63568438,7,4.3,7,6.2,1.9,0
+2015,2014-12-19,HOU,2014-12-19-02,Corey Brewer | Alexey Shved,2,2,20.3995098,Troy Daniels,1,1,2.705882353,7,1.2,5,3.9,2.7,0
+2015,2014-12-19,MIN,2014-12-19-02,Troy Daniels,1,1,2.705882353,Corey Brewer | Ronny Turiaf,2,2,10.45833333,1,-11.9,0,-8.8,3.1,0
+2015,2014-12-19,PHI,2014-12-19-02,Ronny Turiaf,1,1,0,Alexey Shved,1,1,9.941176471,2,-7.5,4,-13.3,-5.8,1
+2015,2014-12-24,DET,2014-12-24-00,Anthony Tolliver,1,1,3.333333333,Tony Mitchell,1,0,,2,-6.9,9,11,17.9,0
+2015,2014-12-24,PHX,2014-12-24-00,Tony Mitchell,1,0,,Anthony Tolliver,1,1,3.333333333,4,-0.5,6,3.4,3.9,1
+2015,2015-01-05,CLE,2015-01-05-01,Iman Shumpert | J.R. Smith,2,2,20.20833333,Lou Amundson | Alex Kirk | Dion Waiters,3,3,12.17121212,5,-2.4,6,3.3,5.7,1
+2015,2015-01-05,NYK,2015-01-05-01,Lou Amundson | Alex Kirk | Lance Thomas,3,3,6.853030303,Iman Shumpert | J.R. Smith,2,2,20.20833333,0,-13.4,4,-7.5,5.9,0
+2015,2015-01-05,OKC,2015-01-05-01,Dion Waiters,1,1,10.45454545,Lance Thomas,1,1,5.136363636,6,3.8,6,1.1,-2.7,0
+2015,2015-01-07,CLE,2015-01-07-11,Timofey Mozgov,1,1,8.542857143,,0,0,0,4,-3.1,7,5.3,8.4,1
+2015,2015-01-07,DEN,2015-01-07-11,,0,0,0,Timofey Mozgov,1,1,8.542857143,5,-1.3,3,-5.1,-3.8,1
+2015,2015-01-07,LAC,2015-01-07-04,,0,0,0,Jared Cunningham,1,1,1.842105263,5,4.5,8,9.3,4.8,1
+2015,2015-01-07,PHI,2015-01-07-04,Jared Cunningham,1,1,1.842105263,,0,0,0,3,-15.1,3,-9.9,5.2,1
+2015,2015-01-09,BOS,2015-01-09-08,,0,0,0,Brandan Wright,1,1,7.542857143,3,-2.2,4,-4.8,-2.6,1
+2015,2015-01-09,PHX,2015-01-09-08,Brandan Wright,1,1,7.542857143,,0,0,0,8,7.2,6,-0.1,-7.3,1
+2015,2015-01-12,BOS,2015-01-12-02,Tayshaun Prince | Austin Rivers,2,2,14.13626374,Jeff Green,1,1,17.57575758,2,-3.9,3,-5.7,-1.8,1
+2015,2015-01-12,MEM,2015-01-12-02,Jeff Green | Russ Smith,2,2,18.40909091,Tayshaun Prince | Quincy Pondexter,2,2,11.77435897,5,-0.9,9,11,11.9,0
+2015,2015-01-12,NOP,2015-01-12-02,Quincy Pondexter,1,1,4.466666667,Austin Rivers | Russ Smith,2,2,7.661904762,5,2,7,4,2,0
+2015,2015-01-13,BOS,2015-01-13-01,Nate Robinson,1,1,5.818181818,Jameer Nelson,1,1,6.75862069,3,-2.6,3,-5.7,-3.1,1
+2015,2015-01-13,DEN,2015-01-13-01,Jameer Nelson,1,1,6.75862069,Nate Robinson,1,1,5.818181818,5,-0.6,2,-9.1,-8.5,1
+2015,2015-01-15,BOS,2015-01-15-03,Chris Douglas-Roberts | Shavlik Randolph,2,2,2.645833333,Austin Rivers,1,1,6.828571429,3,-3.8,4,-3.2,0.6,1
+2015,2015-01-15,LAC,2015-01-15-03,Austin Rivers,1,1,6.828571429,Chris Douglas-Roberts | Reggie Bullock,2,2,4.183333333,7,9.1,7,9.4,0.3,1
+2015,2015-01-15,PHX,2015-01-15-03,Reggie Bullock,1,1,2.6,Shavlik Randolph,1,1,1.0625,6,3.2,5,-1.8,-5,1
+2015,2015-02-10,ATL,2015-02-10-05,,0,0,0,Adreian Payne,1,1,1.666666667,8,5.3,7,4.5,-0.8,0
+2015,2015-02-10,CHA,2015-02-10-04,Troy Daniels | Mo Williams,2,2,14.92073171,Gary Neal,1,1,9.604651163,6,0.4,6,1.6,1.2,0
+2015,2015-02-10,MIN,2015-02-10-04|2015-02-10-05,Gary Neal | Adreian Payne,2,2,11.27131783,Troy Daniels | Mo Williams,2,2,14.92073171,4,-3.8,3,-2.8,1,1
+2015,2015-02-19,BKN,2015-02-19-00,Thaddeus Young,1,1,14.27083333,Kevin Garnett,1,1,6.785714286,3,-12,4,-2,10,0
+2015,2015-02-19,BOS,2015-02-19-04,Gigi Datome | Jonas Jerebko | Isaiah Thomas,3,3,24.14492754,Tayshaun Prince | Marcus Thornton,2,2,16.52307692,5,0.4,5,-1.5,-1.9,0
+2015,2015-02-19,DEN,2015-02-19-05|2015-02-19-09,Will Barton | Victor Claver | Thomas Robinson,3,3,8.99375,Arron Afflalo | Alonzo Gee | JaVale McGee,3,3,24.59543527,2,-6.7,2,-10.1,-3.4,0
+2015,2015-02-19,DET,2015-02-19-03|2015-02-19-04,Reggie Jackson | Tayshaun Prince,2,2,20.42,D.J. Augustin | Kyle Singler | Gigi Datome | Jonas Jerebko,4,4,26.66505636,4,0.3,2,-2.8,-3.1,0
+2015,2015-02-19,HOU,2015-02-19-06|2015-02-19-07,Pablo Prigioni | K.J. McDaniels,2,2,13.82826476,Alexey Shved | Isaiah Canaan,2,2,13.77538462,7,1.2,7,4.7,3.5,0
+2015,2015-02-19,MIA,2015-02-19-01,Goran Dragić | Zoran Dragić,2,2,17.21153846,Norris Cole | Justin Hamilton | Shawne Williams | Danny Granger,4,4,21.92962605,4,-4.3,6,4.6,8.9,0
+2015,2015-02-19,MIL,2015-02-19-02,Michael Carter-Williams | Tyler Ennis | Miles Plumlee,3,3,22.01603433,Brandon Knight | Kendall Marshall,2,2,21.96428571,8,4.9,3,-4.3,-9.2,0
+2015,2015-02-19,MIN,2015-02-19-00,Kevin Garnett,1,1,6.785714286,Thaddeus Young,1,1,14.27083333,4,-2.9,3,-3.4,-0.5,1
+2015,2015-02-19,NOP,2015-02-19-01|2015-02-19-10,Norris Cole | Justin Hamilton | Shawne Williams | Ish Smith,4,4,16.89629271,John Salmons,1,1,2,5,-2,7,1.5,3.5,0
+2015,2015-02-19,NYK,2015-02-19-06,Alexey Shved,1,1,7.615384615,Pablo Prigioni,1,1,4.674418605,3,-4.8,2,-15.2,-10.4,0
+2015,2015-02-19,OKC,2015-02-19-03|2015-02-19-10,D.J. Augustin | Kyle Singler | Enes Kanter | Steve Novak,4,4,33.77781213,Reggie Jackson | Grant Jerrett | Kendrick Perkins | Tibor Pleiß | Ish Smith,5,4,,6,4.3,6,3.9,-0.4,0
+2015,2015-02-19,PHI,2015-02-19-02|2015-02-19-07|2015-02-19-09,Isaiah Canaan | JaVale McGee,2,2,11.33647059,Michael Carter-Williams | K.J. McDaniels,2,2,24.10506567,4,-3.4,2,-6.9,-3.5,0
+2015,2015-02-19,PHX,2015-02-19-01|2015-02-19-02|2015-02-19-04,Danny Granger | John Salmons | Brandon Knight | Kendall Marshall | Marcus Thornton,5,5,39.1540293,Goran Dragić | Zoran Dragić | Tyler Ennis | Miles Plumlee | Isaiah Thomas,5,5,39.51548371,3,-5.3,4,-3.5,1.8,0
+2015,2015-02-19,POR,2015-02-19-05,Arron Afflalo | Alonzo Gee,2,2,19.41896468,Will Barton | Victor Claver | Thomas Robinson,3,3,8.99375,5,2.7,7,4.8,2.1,0
+2015,2015-02-19,SAC,2015-02-19-08,Andre Miller,1,1,3.588235294,Ramon Sessions,1,1,5.444444444,2,-13.2,3,-5.3,7.9,0
+2015,2015-02-19,UTA,2015-02-19-03,Grant Jerrett | Kendrick Perkins | Tibor Pleiß,3,2,,Enes Kanter | Steve Novak,2,2,16.01855288,4,2.4,8,7.9,5.5,0
+2015,2015-02-19,WAS,2015-02-19-08,Ramon Sessions,1,1,5.444444444,Andre Miller,1,1,3.588235294,4,2.7,3,-6.9,-9.6,0
+2016,2015-12-24,NOP,2015-12-24-01,,0,0,0,Ish Smith,1,1,8.851851852,5,0,3,-2.7,-2.7,0
+2016,2015-12-24,PHI,2015-12-24-01,Ish Smith,1,1,8.851851852,,0,0,0,0,-19.1,3,-7.7,11.4,0
+2016,2016-01-12,CLE,2016-01-12-00,,0,0,0,Joe Harris,1,1,0.6,8,7.1,7,4,-3.1,0
+2016,2016-01-12,ORL,2016-01-12-00,Joe Harris,1,1,0.6,,0,0,0,4,-5.4,1,-7.8,-2.4,0
+2016,2016-01-22,HOU,2016-01-22-10,Josh Smith,1,1,5.65625,,0,0,0,6,0.2,4,-5.2,-5.4,0
+2016,2016-01-22,LAC,2016-01-22-10,,0,0,0,Josh Smith,1,1,5.65625,8,7.2,7,4.1,-3.1,0
+2016,2016-02-16,CHA,2016-02-16-00,Courtney Lee,1,1,10.01960784,P.J. Hairston | Brian Roberts,2,2,10.79166667,7,3.5,8,6.5,3,0
+2016,2016-02-16,DET,2016-02-16-01,Tobias Harris,1,1,13.65306122,Ersan İlyasova | Brandon Jennings,2,2,18.15301003,4,-2.5,6,3.2,5.7,0
+2016,2016-02-16,MEM,2016-02-16-00,P.J. Hairston | Chris Andersen,2,2,7.81547619,Courtney Lee,1,1,10.01960784,7,5.6,7,2.6,-3,1
+2016,2016-02-16,MIA,2016-02-16-00,Brian Roberts,1,1,4.833333333,Chris Andersen,1,1,1.857142857,6,-2.1,8,8,10.1,1
+2016,2016-02-16,ORL,2016-02-16-01,Ersan İlyasova | Brandon Jennings,2,2,18.15301003,Tobias Harris,1,1,13.65306122,3,-5.2,4,-2.7,2.5,1
+2016,2016-02-18,ATL,2016-02-18-05,Kirk Hinrich,1,1,3.771428571,Justin Holiday | Shelvin Mack,2,2,6.298076923,5,4.8,5,3.8,-1,0
+2016,2016-02-18,CHI,2016-02-18-05,Justin Holiday,1,1,2.423076923,Kirk Hinrich,1,1,3.771428571,3,-5.2,5,-1.8,3.4,0
+2016,2016-02-18,CLE,2016-02-18-03,Channing Frye,1,1,5.204545455,Jared Cunningham | Anderson Varejão,2,2,5.180645161,8,9,6,6.2,-2.8,0
+2016,2016-02-18,DEN,2016-02-18-04,D.J. Augustin | Steve Novak,2,2,6.605042017,Randy Foye,1,1,5.981481481,5,1.3,4,-1,-2.3,0
+2016,2016-02-18,LAC,2016-02-18-02,Jeff Green,1,1,12.18867925,Lance Stephenson,1,1,4.744186047,7,4.1,6,6,1.9,0
+2016,2016-02-18,MEM,2016-02-18-02,Lance Stephenson,1,1,4.744186047,Jeff Green,1,1,12.18867925,7,5.6,7,2.6,-3,1
+2016,2016-02-18,MIA,2016-02-18-01|2016-02-18-06,,0,0,0,Brian Roberts | Jarnell Stokes,2,2,5.833333333,6,-2.1,8,8,10.1,1
+2016,2016-02-18,NOP,2016-02-18-06,Jarnell Stokes,1,1,1,,0,0,0,4,-4.4,4,-3.7,0.7,0
+2016,2016-02-18,OKC,2016-02-18-04,Randy Foye,1,1,5.981481481,D.J. Augustin | Steve Novak,2,2,6.605042017,8,6.3,4,-0.5,-6.8,0
+2016,2016-02-18,ORL,2016-02-18-03,Jared Cunningham,1,1,2.6,Channing Frye,1,1,5.204545455,3,-5.2,4,-2.7,2.5,1
+2016,2016-02-18,PHX,2016-02-18-00,DeJuan Blair | Kris Humphries,2,2,8.532019704,Markieff Morris,1,1,11.62162162,1,-10.6,3,-12.2,-1.6,0
+2016,2016-02-18,POR,2016-02-18-01|2016-02-18-03,Brian Roberts | Anderson Varejão,2,2,7.413978495,,0,0,0,8,8.9,6,2.1,-6.8,0
+2016,2016-02-18,UTA,2016-02-18-05,Shelvin Mack,1,1,3.875,,0,0,0,8,8.4,3,-1.9,-10.3,0
+2016,2016-02-18,WAS,2016-02-18-00,Markieff Morris,1,1,11.62162162,DeJuan Blair | Kris Humphries,2,2,8.532019704,3,-7,6,1.8,8.8,0
+2017,2017-01-07,ATL,2017-01-07-01,Mike Dunleavy | Mo Williams,2,1,,Kyle Korver,1,1,9.53125,7,1,6,0.4,-0.6,1
+2017,2017-01-07,CLE,2017-01-07-01,Kyle Korver,1,1,9.53125,Mike Dunleavy | Mo Williams,2,1,,8,4.4,4,-2.9,-7.3,0
+2017,2017-01-18,ATL,2017-01-18-00,,0,0,0,Mo Williams,1,0,,9,8.4,6,-1.8,-10.2,1
+2017,2017-01-18,DEN,2017-01-18-00,Mo Williams,1,0,,,0,0,0,5,-0.7,5,-0.8,-0.1,0
+2017,2017-02-02,CHA,2017-02-02-01,Miles Plumlee,1,1,2.5625,Spencer Hawes | Roy Hibbert,2,2,12.42380952,3,-0.4,3,-2.1,-1.7,1
+2017,2017-02-02,MIL,2017-02-02-01,Spencer Hawes | Roy Hibbert,2,2,12.42380952,Miles Plumlee,1,1,2.5625,1,-9.7,5,1.1,10.8,1
+2017,2017-02-13,CHA,2017-02-13-01,Chris Andersen,1,1,2.333333333,,0,0,0,1,-7.8,5,4.3,12.1,1
+2017,2017-02-13,CLE,2017-02-13-01,,0,0,0,Chris Andersen,1,1,2.333333333,7,7.5,5,-1.9,-9.4,0
+2017,2017-02-13,DEN,2017-02-13-00,Mason Plumlee,1,1,11.05555556,Jusuf Nurkić,1,1,7.955555556,5,-2.2,5,2.6,4.8,1
+2017,2017-02-13,POR,2017-02-13-00,Jusuf Nurkić,1,1,7.955555556,Mason Plumlee,1,1,11.05555556,5,1,6,1.1,0.1,0
+2017,2017-02-14,ORL,2017-02-14-00,Terrence Ross,1,1,10.35185185,Serge Ibaka,1,1,15.10714286,3,-11.2,3,-7.2,4,0
+2017,2017-02-14,TOR,2017-02-14-00,Serge Ibaka,1,1,15.10714286,Terrence Ross,1,1,10.35185185,4,1.5,6,0,-1.5,1
+2017,2017-02-20,NOP,2017-02-20-00,Omri Casspi | DeMarcus Cousins,2,2,33.64545455,Tyreke Evans | Langston Galloway | Buddy Hield,3,3,26.66350141,4,-6.1,4,-0.9,5.2,0
+2017,2017-02-20,SAC,2017-02-20-00,Tyreke Evans | Langston Galloway | Buddy Hield,3,3,26.66350141,Omri Casspi | DeMarcus Cousins,2,2,33.64545455,5,-2.8,2,-6,-3.2,0
+2017,2017-02-22,ATL,2017-02-22-01,Ersan İlyasova,1,1,14.30357143,Tiago Splitter,1,0,,5,-3.9,5,-0.2,3.7,1
+2017,2017-02-22,BKN,2017-02-22-02,Andrew Nicholson | Marcus Thornton,2,2,9.136363636,Bojan Bogdanović | Chris McCullough,2,2,16.73636364,0,-8,3,-6.8,1.2,1
+2017,2017-02-22,PHI,2017-02-22-01,Tiago Splitter,1,0,,Ersan İlyasova,1,1,14.30357143,4,-7.2,3,-8.8,-1.6,1
+2017,2017-02-22,WAS,2017-02-22-02,Bojan Bogdanović | Chris McCullough,2,2,16.73636364,Andrew Nicholson | Marcus Thornton,2,2,9.136363636,9,11.6,7,1.1,-10.5,0
+2017,2017-02-23,ATL,2017-02-23-02,,0,0,0,Mike Scott,1,1,2.5,5,-3.9,5,-0.2,3.7,1
+2017,2017-02-23,BKN,2017-02-23-04,K.J. McDaniels,1,1,2.75862069,,0,0,0,0,-8,3,-6.8,1.2,1
+2017,2017-02-23,CHI,2017-02-23-00,Joffrey Lauvergne | Anthony Morrow | Cameron Payne,3,3,16.77,Taj Gibson | Doug McDermott,2,2,21.77727273,5,-3.5,4,-5.2,-1.7,0
+2017,2017-02-23,DAL,2017-02-23-06,Nerlens Noel,1,1,8.862068966,Justin Anderson | Andrew Bogut,2,2,9.489441931,6,2.8,6,1.7,-1.1,0
+2017,2017-02-23,DEN,2017-02-23-05,Roy Hibbert,1,1,5.166666667,,0,0,0,4,-3.1,7,9.6,12.7,1
+2017,2017-02-23,HOU,2017-02-23-03|2017-02-23-04|2017-02-23-07,Marcelo Huertas | Lou Williams,2,2,21.32533733,Tyler Ennis | K.J. McDaniels | Corey Brewer,3,3,8.802002225,6,5.5,6,7.7,2.2,0
+2017,2017-02-23,LAL,2017-02-23-03|2017-02-23-07,Tyler Ennis | Corey Brewer,2,2,6.043381535,Marcelo Huertas | Lou Williams,2,2,21.32533733,3,-5.9,1,-13.9,-8,0
+2017,2017-02-23,MIL,2017-02-23-05,,0,0,0,Roy Hibbert,1,1,5.166666667,4,-0.8,7,3.5,4.3,1
+2017,2017-02-23,OKC,2017-02-23-00,Taj Gibson | Doug McDermott,2,2,21.77727273,Joffrey Lauvergne | Anthony Morrow | Cameron Payne,3,3,16.77,4,-6.1,6,3.2,9.3,0
+2017,2017-02-23,PHI,2017-02-23-06,Justin Anderson | Andrew Bogut,2,2,9.489441931,Nerlens Noel,1,1,8.862068966,4,-7.2,3,-8.8,-1.6,1
+2017,2017-02-23,PHX,2017-02-23-01|2017-02-23-02,Jared Sullinger | Mike Scott,2,2,5.863636364,P.J. Tucker,1,1,7.035087719,3,-5.5,4,-2.5,3,0
+2017,2017-02-23,TOR,2017-02-23-01,P.J. Tucker,1,1,7.035087719,Jared Sullinger,1,1,3.363636364,4,-0.5,6,1.7,2.2,1
+2018,2017-11-07,PHX,2017-11-07-00,Greg Monroe,1,1,6.8,Eric Bledsoe,1,1,15.66666667,4,-6.2,3,-7.6,-1.4,0
+2018,2017-12-07,BKN,2017-12-07-03,Jahlil Okafor | Nik Stauskas,2,2,5.666666667,Trevor Booker,1,1,10.05555556,4,-0.6,2,-6,-5.4,0
+2018,2017-12-07,PHI,2017-12-07-03,Trevor Booker,1,1,10.05555556,Jahlil Okafor | Nik Stauskas,2,2,5.666666667,6,2.1,2,-3.6,-5.7,0
+2018,2018-01-29,DET,2018-01-29-00,Blake Griffin | Brice Johnson | Willie Reed,3,3,29.33255633,Avery Bradley | Tobias Harris | Boban Marjanović,3,3,39.31885965,1,-3.1,6,0.9,4,1
+2018,2018-01-29,LAC,2018-01-29-00,Avery Bradley | Tobias Harris | Boban Marjanović,3,3,39.31885965,Blake Griffin | Brice Johnson | Willie Reed,3,3,29.33255633,7,4.9,7,3.3,-1.6,0
+2018,2018-02-01,CHI,2018-02-01-00,Tony Allen | Ömer Aşık | Jameer Nelson,3,3,11.10706735,Nikola Mirotić,1,1,16.8,4,-3.1,2,-9.7,-6.6,1
+2018,2018-02-01,NOP,2018-02-01-00,Nikola Mirotić,1,1,16.8,Tony Allen | Ömer Aşık | Jameer Nelson,3,3,11.10706735,7,1.1,7,2,0.9,1
+2018,2018-02-05,BKN,2018-02-05-01,Rashad Vaughn,1,1,2.681818182,Tyler Zeller,1,1,7.142857143,3,-6.4,1,-5.9,0.5,1
+2018,2018-02-05,MIL,2018-02-05-01,Tyler Zeller,1,1,7.142857143,Rashad Vaughn,1,1,2.681818182,7,3.5,4,-2.3,-5.8,0
+2018,2018-02-07,CHA,2018-02-07-00,Willy Hernangómez,1,1,4.269230769,Johnny O'Bryant,1,1,4.75,5,0.5,5,-1.2,-1.7,0
+2018,2018-02-07,NYK,2018-02-07-00,Johnny O'Bryant,1,1,4.75,Willy Hernangómez,1,1,4.269230769,3,-5.2,1,-12,-6.8,1
+2018,2018-02-08,ATL,2018-02-08-01|2018-02-08-08,Okaro White | Sheldon Mac,2,1,,Luke Babbitt,1,1,6.108108108,4,-4.1,3,-8.1,-4,0
+2018,2018-02-08,BKN,2018-02-08-06,Dante Cunningham,1,1,4.960784314,Rashad Vaughn,1,1,2.565217391,2,-8.4,2,-3.9,4.5,1
+2018,2018-02-08,CHI,2018-02-08-00|2018-02-08-07,Willie Reed | Noah Vonleh,2,2,8.248917749,Jameer Nelson,1,1,5.139534884,2,-5.2,3,-8.9,-3.7,1
+2018,2018-02-08,CLE,2018-02-08-02|2018-02-08-05|2018-02-08-14,Jordan Clarkson | Larry Nance Jr. | George Hill | Rodney Hood,4,4,50.16928413,Dwyane Wade | Channing Frye | Isaiah Thomas | Iman Shumpert | Jae Crowder | Derrick Rose,6,6,53.51079823,5,-6.8,6,5.4,12.2,0
+2018,2018-02-08,DAL,2018-02-08-13,Doug McDermott,1,1,7.181818182,Devin Harris,1,1,8.477272727,2,-2.9,3,-4.3,-1.4,0
+2018,2018-02-08,DEN,2018-02-08-13,Devin Harris,1,1,8.477272727,Emmanuel Mudiay,1,1,8.547619048,6,2.8,6,0.3,-2.5,0
+2018,2018-02-08,DET,2018-02-08-00|2018-02-08-15,Jameer Nelson | James Ennis,2,2,12.02842377,Willie Reed | Brice Johnson,2,2,6.420634921,5,0.2,2,-7.7,-7.9,1
+2018,2018-02-08,LAL,2018-02-08-05,Channing Frye | Isaiah Thomas,2,2,19.55151515,Jordan Clarkson | Larry Nance Jr.,2,2,23.11859838,7,0.7,6,2.7,2,0
+2018,2018-02-08,MEM,2018-02-08-15,Brice Johnson,1,1,1.777777778,James Ennis,1,1,6.888888889,2,-7.5,0,-11.7,-4.2,0
+2018,2018-02-08,MIA,2018-02-08-01|2018-02-08-02,Luke Babbitt | Dwyane Wade,2,2,17.26028202,Okaro White,1,1,3.333333333,3,-2,5,3.6,5.6,0
+2018,2018-02-08,NOP,2018-02-08-06,Rashad Vaughn,1,1,2.565217391,Dante Cunningham,1,1,4.960784314,5,-2.4,9,6.8,9.2,1
+2018,2018-02-08,NYK,2018-02-08-13,Emmanuel Mudiay,1,1,8.547619048,Doug McDermott,1,1,7.181818182,3,-5.2,1,-10.3,-5.1,1
+2018,2018-02-08,ORL,2018-02-08-16,,0,0,0,Elfrid Payton,1,1,13.02272727,5,2.3,2,-4.9,-7.2,0
+2018,2018-02-08,PHX,2018-02-08-16,Elfrid Payton,1,1,13.02272727,,0,0,0,1,-15.3,1,-11.1,4.2,0
+2018,2018-02-08,POR,2018-02-08-07,,0,0,0,Noah Vonleh,1,1,3.606060606,6,2.1,9,8.9,6.8,0
+2018,2018-02-08,SAC,2018-02-08-14|2018-02-08-17,Iman Shumpert | Joe Johnson | Bruno Caboclo,3,3,11.70982143,George Hill | Malachi Richardson,2,2,13.73581395,4,-5.1,2,-7.2,-2.1,0
+2018,2018-02-08,TOR,2018-02-08-17,Malachi Richardson,1,1,3.48,Bruno Caboclo,1,1,0,7,8.2,9,11.6,3.4,0
+2018,2018-02-08,UTA,2018-02-08-14,Jae Crowder | Derrick Rose,2,2,18.37853774,Rodney Hood | Joe Johnson,2,2,24.07612179,8,10.2,8,4.9,-5.3,0
+2018,2018-02-08,WAS,2018-02-08-08,,0,0,0,Sheldon Mac,1,0,,6,0.1,6,1,0.9,0
+2019,2018-11-12,MIN,2018-11-12-00,Jerryd Bayless | Robert Covington | Dario Šarić,3,2,,Jimmy Butler | Justin Patton,2,1,,3,-9.3,7,8.2,17.5,0
+2019,2018-11-12,PHI,2018-11-12-00,Jimmy Butler | Justin Patton,2,1,,Jerryd Bayless | Robert Covington | Dario Šarić,3,2,,6,-1.4,8,6.2,7.6,0
+2019,2018-11-29,CLE,2018-11-29-00,Alec Burks,1,1,8.411764706,Kyle Korver,1,1,6.75,3,-3.1,3,-11.4,-8.3,1
+2019,2018-11-29,UTA,2018-11-29-00,Kyle Korver,1,1,6.75,Alec Burks,1,1,8.411764706,4,-8.1,5,6.5,14.6,0
+2019,2018-12-07,CLE,2018-12-07-01,Matthew Dellavedova | John Henson,2,2,7.30952381,George Hill | Sam Dekker,2,2,17.1025641,3,-8.7,3,-8.3,0.4,1
+2019,2018-12-07,MIL,2018-12-07-01,George Hill | Jason Smith,2,2,14.43589744,Matthew Dellavedova | John Henson,2,2,7.30952381,6,9,8,6.4,-2.6,0
+2019,2018-12-07,WAS,2018-12-07-01,Sam Dekker,1,1,6.333333333,Jason Smith,1,1,3.666666667,6,-2.2,2,-6.7,-4.5,1
+2019,2018-12-17,PHX,2018-12-17-00,Kelly Oubre Jr. | Austin Rivers,2,2,20.10344828,Trevor Ariza,1,1,9.923076923,2,-12.1,2,-6.5,5.6,0
+2019,2018-12-17,WAS,2018-12-17-00,Trevor Ariza,1,1,9.923076923,Kelly Oubre Jr. | Austin Rivers,2,2,20.10344828,4,-3.2,4,-2.7,0.5,1
+2019,2019-01-03,CHI,2019-01-03-02,MarShon Brooks | Wayne Selden,2,2,11.92672414,Justin Holiday,1,1,11.57894737,4,-4.9,1,-13.2,-8.3,1
+2019,2019-01-03,MEM,2019-01-03-02,Justin Holiday,1,1,11.57894737,MarShon Brooks | Wayne Selden,2,2,11.92672414,2,-5,1,-12.5,-7.5,0
+2019,2019-01-07,CHI,2019-01-07-02,Michael Carter-Williams,1,1,4.3125,,0,0,0,3,-6.8,1,-12,-5.2,1
+2019,2019-01-07,HOU,2019-01-07-02,,0,0,0,Michael Carter-Williams,1,1,4.3125,8,5.4,6,1.6,-3.8,1
+2019,2019-01-22,CHI,2019-01-22-00,Carmelo Anthony,1,1,13.4,,0,0,0,1,-14,2,-3.2,10.8,1
+2019,2019-01-22,HOU,2019-01-22-00,,0,0,0,Carmelo Anthony,1,1,13.4,5,0.9,7,6.4,5.5,1
+2019,2019-01-31,DAL,2019-01-31-02,Trey Burke | Tim Hardaway Jr. | Courtney Lee | Kristaps Porziņģis,4,3,,DeAndre Jordan | Wesley Matthews | Dennis Smith Jr.,3,3,37.02568182,5,1.7,4,-4.8,-6.5,1
+2019,2019-01-31,NYK,2019-01-31-02,DeAndre Jordan | Wesley Matthews | Dennis Smith Jr.,3,3,37.02568182,Trey Burke | Tim Hardaway Jr. | Courtney Lee | Kristaps Porziņģis,4,3,,0,-12,2,-6.3,5.7,0
+2019,2019-02-01,CHI,2019-02-01-01,Timothé Luwawu-Cabarrot,1,1,1.666666667,,0,0,0,2,-6,5,-0.1,5.9,1
+2019,2019-02-01,OKC,2019-02-01-01,,0,0,0,Timothé Luwawu-Cabarrot,1,1,1.666666667,7,2.7,5,1.7,-1,0
+2019,2019-02-04,CLE,2019-02-04-01,Wade Baldwin | Nik Stauskas,2,2,7.943181818,Rodney Hood,1,1,12.15555556,3,-9.8,4,-6.5,3.3,1
+2019,2019-02-04,POR,2019-02-04-01,Rodney Hood,1,1,12.15555556,Wade Baldwin | Nik Stauskas,2,2,7.943181818,7,9.9,6,5.6,-4.3,1
+2019,2019-02-06,CHI,2019-02-06-04,Otto Porter,1,1,12.63414634,Jabari Parker | Bobby Portis,2,2,28.34731935,2,-5.9,6,1.3,7.2,1
+2019,2019-02-06,DET,2019-02-06-01,Sviatoslav Mykhailiuk,1,1,3.256410256,Reggie Bullock,1,1,12.13636364,5,1.1,8,9.4,8.3,1
+2019,2019-02-06,LAC,2019-02-06-00,Wilson Chandler | Mike Muscala | Landry Shamet,3,3,22.43479117,Tobias Harris | Boban Marjanović | Mike Scott,3,3,32.43690754,6,1.7,6,1.4,-0.3,1
+2019,2019-02-06,LAL,2019-02-06-01,Reggie Bullock,1,1,12.13636364,Sviatoslav Mykhailiuk,1,1,3.256410256,4,-7.6,3,-6.1,1.5,1
+2019,2019-02-06,MIA,2019-02-06-03,Ryan Anderson,1,1,3.733333333,Wayne Ellington | Tyler Johnson,2,2,19.15545455,4,-2.5,3,-1.6,0.9,0
+2019,2019-02-06,PHI,2019-02-06-00|2019-02-06-02,Tobias Harris | Boban Marjanović | Mike Scott | Malachi Richardson,4,4,33.8005439,Wilson Chandler | Mike Muscala | Landry Shamet,3,3,22.43479117,6,8.4,7,4.1,-4.3,1
+2019,2019-02-06,PHX,2019-02-06-03,Wayne Ellington | Tyler Johnson,2,2,19.15545455,Ryan Anderson,1,1,3.733333333,0,-13.2,4,-5.3,7.9,0
+2019,2019-02-06,TOR,2019-02-06-02,,0,0,0,Malachi Richardson,1,1,1.363636364,6,5.1,7,3,-2.1,1
+2019,2019-02-06,WAS,2019-02-06-04,Jabari Parker | Bobby Portis,2,2,28.34731935,Otto Porter,1,1,12.63414634,4,-1.3,5,0.5,1.8,1
+2019,2019-02-07,ATL,2019-02-07-21|2019-02-07-22,Shelvin Mack | Jabari Bird,2,1,,Tyler Dorsey,1,1,3.333333333,5,-1.9,4,-3.3,-1.4,0
+2019,2019-02-07,BKN,2019-02-07-11,Greg Monroe,1,1,4.815789474,,0,0,0,6,1.2,4,-1.8,-3,0
+2019,2019-02-07,BOS,2019-02-07-22,,0,0,0,Jabari Bird,1,0,,9,10.4,4,-0.6,-11,0
+2019,2019-02-07,CLE,2019-02-07-03,Marquese Chriss | Brandon Knight,2,2,4.8125,Wade Baldwin | Nik Stauskas | Alec Burks,3,3,18.51180927,2,-11.1,5,-4.4,6.7,1
+2019,2019-02-07,DAL,2019-02-07-00,Justin Jackson | Zach Randolph,2,1,,Harrison Barnes,1,1,17.67346939,5,2.3,2,-13.6,-15.9,1
+2019,2019-02-07,DET,2019-02-07-05,Thon Maker,1,1,4.685714286,Stanley Johnson,1,1,7.458333333,5,1.1,8,9.4,8.3,1
+2019,2019-02-07,HOU,2019-02-07-03|2019-02-07-19,Iman Shumpert,1,1,8.904761905,Marquese Chriss | Brandon Knight | James Ennis,3,3,12.1625,7,2.9,7,4.1,1.2,1
+2019,2019-02-07,IND,2019-02-07-24,Wade Baldwin | Nik Stauskas,2,2,7.943181818,,0,0,0,6,3.2,6,3.5,0.3,0
+2019,2019-02-07,LAC,2019-02-07-06|2019-02-07-08,JaMychal Green | Garrett Temple | Michael Beasley | Ivica Zubac,4,4,34.75493786,Avery Bradley | Mike Muscala,2,2,15.58879722,6,1.7,7,4.6,2.9,1
+2019,2019-02-07,LAL,2019-02-07-08,Mike Muscala,1,1,7.425531915,Michael Beasley | Ivica Zubac,2,2,15.47668998,4,-7.6,2,-7.8,-0.2,1
+2019,2019-02-07,MEM,2019-02-07-06|2019-02-07-16|2019-02-07-21,Avery Bradley | C.J. Miles | Jonas Valančiūnas | Delon Wright | Tyler Dorsey,5,5,36.62414966,JaMychal Green | Garrett Temple | Marc Gasol | Shelvin Mack,4,4,42.95749317,3,-5.9,4,2.3,8.2,0
+2019,2019-02-07,MIL,2019-02-07-05,Nikola Mirotić,1,1,16.6875,Thon Maker | Jason Smith,2,2,7.852380952,9,11,8,4.9,-6.1,0
+2019,2019-02-07,NOP,2019-02-07-02|2019-02-07-05,Markieff Morris | Stanley Johnson | Jason Smith,3,3,22.125,Wesley Johnson | Nikola Mirotić,2,2,20.34134615,3,-2.1,5,-1.2,0.9,0
+2019,2019-02-07,ORL,2019-02-07-10,Markelle Fultz,1,1,8.157894737,Jonathon Simmons,1,1,6.902439024,3,-0.5,7,11.1,11.6,0
+2019,2019-02-07,PHI,2019-02-07-10|2019-02-07-19,Jonathon Simmons | James Ennis,2,2,14.25243902,Markelle Fultz,1,1,8.157894737,6,8.4,7,4.1,-4.3,1
+2019,2019-02-07,POR,2019-02-07-18,Skal Labissière,1,1,2.769230769,Caleb Swanigan,1,1,1.944444444,6,5.8,6,5.8,0,1
+2019,2019-02-07,SAC,2019-02-07-00|2019-02-07-03|2019-02-07-18,Harrison Barnes | Alec Burks | Caleb Swanigan,3,3,30.18654128,Justin Jackson | Zach Randolph | Iman Shumpert | Skal Labissière,4,3,,5,-5.4,4,0.8,6.2,0
+2019,2019-02-07,TOR,2019-02-07-11|2019-02-07-16,Marc Gasol,1,1,15.73584906,Greg Monroe | C.J. Miles | Jonas Valančiūnas | Delon Wright,4,4,29.94334049,6,5.1,7,3.5,-1.6,1
+2019,2019-02-07,WAS,2019-02-07-02,Wesley Johnson,1,1,3.653846154,Markieff Morris,1,1,11.5,4,-3,5,0.5,3.5,1
+2020,2019-12-23,CLE,2019-12-23-01,Dante Exum,1,1,2.181818182,Jordan Clarkson,1,1,14.5862069,3,-13.4,3,-7.9,5.5,0
+2020,2019-12-23,UTA,2019-12-23-01,Jordan Clarkson,1,1,14.5862069,Dante Exum,1,1,2.181818182,6,-1.6,10,12.4,14,0
+2020,2020-01-16,ATL,2020-01-16-00,Treveon Graham | Jeff Teague,2,2,18.35828877,Allen Crabbe,1,1,5.107142857,3,-8.5,4,-7.7,0.8,0
+2020,2020-01-16,MIN,2020-01-16-00,Allen Crabbe,1,1,5.107142857,Treveon Graham | Jeff Teague,2,2,18.35828877,4,-1.2,0,-6.9,-5.7,1
+2020,2020-01-21,POR,2020-01-21-00,Trevor Ariza | Wenyen Gabriel | Caleb Swanigan,3,3,8.441558442,Kent Bazemore | Anthony Tolliver,2,2,11.81606765,5,-2.8,6,0.2,3,1
+2020,2020-01-21,SAC,2020-01-21-00,Kent Bazemore | Anthony Tolliver,2,2,11.81606765,Trevor Ariza | Wenyen Gabriel | Caleb Swanigan,3,3,8.441558442,3,-4.5,6,0.5,5,1
+2020,2020-01-24,DAL,2020-01-24-00,Justin Patton,1,1,1.8,Isaiah Roby,1,0,,6,5.1,4,-0.2,-5.3,1
+2020,2020-01-24,OKC,2020-01-24-00,Isaiah Roby,1,0,,Justin Patton,1,1,1.8,6,2.8,7,4.4,1.6,0
+2020,2020-01-25,DAL,2020-01-25-01,Willie Cauley-Stein,1,1,7.87804878,,0,0,0,6,5.1,5,2.2,-2.9,1
+2020,2020-01-25,GSW,2020-01-25-01,,0,0,0,Willie Cauley-Stein,1,1,7.87804878,1,-11.6,2,-10.7,0.9,1
+2020,2020-02-05,ATL,2020-02-05-01,Clint Capela | Nene,2,1,,Evan Turner,1,1,3.263157895,4,-7.7,5,-1.4,6.3,1
+2020,2020-02-05,DEN,2020-02-05-01,Gerald Green | Keita Bates-Diop | Shabazz Napier | Noah Vonleh,4,3,,Malik Beasley | Juan Hernangomez | Jarred Vanderbilt,3,3,12.1849992,6,3,6,0.1,-2.9,1
+2020,2020-02-05,HOU,2020-02-05-01,Jordan Bell | Robert Covington,2,2,15.88657407,Clint Capela | Nene | Gerald Green,3,1,,6,2.8,7,6.2,3.4,1
+2020,2020-02-05,MIN,2020-02-05-01,Evan Turner | Malik Beasley | Juan Hernangomez | Jarred Vanderbilt,4,4,15.4481571,Keita Bates-Diop | Shabazz Napier | Noah Vonleh | Jordan Bell | Robert Covington,5,5,36.41269502,0,-6.7,3,-5.2,1.5,1
+2020,2020-02-06,ATL,2020-02-06-04|2020-02-06-08|2020-02-06-15,Derrick Walton | Skal Labissiere | Dewayne Dedmon,3,3,13.07854762,Alex Len | Jabari Parker,2,2,23.725,4,-7.1,5,-1.4,5.7,1
+2020,2020-02-06,CLE,2020-02-06-16,Andre Drummond,1,1,17.75510204,John Henson | Brandon Knight,2,2,9.9375,1,-8.1,4,-5.3,2.8,0
+2020,2020-02-06,DEN,2020-02-06-10,Jordan McRae,1,1,12.75862069,Shabazz Napier,1,1,9.638888889,7,4.1,6,0.1,-4,1
+2020,2020-02-06,DET,2020-02-06-16,John Henson | Brandon Knight,2,2,9.9375,Andre Drummond,1,1,17.75510204,3,-4.7,1,-7.6,-2.9,0
+2020,2020-02-06,GSW,2020-02-06-07|2020-02-06-09,Andrew Wiggins,1,1,22.42857143,Jacob Evans | D'Angelo Russell | Omari Spellman | Alec Burks | Glenn Robinson,5,5,64.89782175,3,-7.8,2,-9.7,-1.9,1
+2020,2020-02-06,HOU,2020-02-06-12,Bruno Caboclo,1,1,2.818181818,Jordan Bell,1,1,3.074074074,6,2.8,6,3.7,0.9,1
+2020,2020-02-06,LAC,2020-02-06-04|2020-02-06-14,Marcus Morris | Isaiah Thomas,2,2,31.75813953,Derrick Walton | Maurice Harkless | Jerome Robinson,3,3,10.57867495,8,5.7,6,7.7,2,0
+2020,2020-02-06,MEM,2020-02-06-11|2020-02-06-12,Dion Waiters | Justise Winslow | Gorgui Dieng | Jordan Bell,4,4,31.09317816,Jae Crowder | Solomon Hill | Andre Iguodala | Bruno Caboclo,4,3,,7,1.7,4,-1.6,-3.3,0
+2020,2020-02-06,MIA,2020-02-06-11,Jae Crowder | Solomon Hill | Andre Iguodala,3,2,,Dion Waiters | Justise Winslow | James Johnson,3,3,26.27272727,6,4.7,4,-0.1,-4.8,0
+2020,2020-02-06,MIN,2020-02-06-07|2020-02-06-11,Jacob Evans | D'Angelo Russell | Omari Spellman | James Johnson,4,4,41.56448842,Andrew Wiggins | Gorgui Dieng,2,2,29.84161491,0,-6.9,3,-5.2,1.7,1
+2020,2020-02-06,NYK,2020-02-06-14,Maurice Harkless,1,1,5.5,Marcus Morris,1,1,19.55813953,4,-2.1,3,-5,-2.9,0
+2020,2020-02-06,ORL,2020-02-06-06,James Ennis,1,1,5.816326531,,0,0,0,2,-8.8,5,-2.3,6.5,0
+2020,2020-02-06,PHI,2020-02-06-06|2020-02-06-09,Alec Burks | Glenn Robinson,2,2,29,James Ennis,1,1,5.816326531,6,-1.5,6,0.6,2.1,0
+2020,2020-02-06,POR,2020-02-06-08,,0,0,0,Skal Labissiere,1,1,5.757575758,6,0.6,3,-4.2,-4.8,1
+2020,2020-02-06,SAC,2020-02-06-15,Alex Len | Jabari Parker,2,2,23.725,Dewayne Dedmon,1,1,5.147058824,4,-4.2,7,3.3,7.5,1
+2020,2020-02-06,WAS,2020-02-06-10|2020-02-06-14,Shabazz Napier | Jerome Robinson,2,2,12.54365079,Jordan McRae | Isaiah Thomas,2,2,24.95862069,4,-5.2,5,1.5,6.7,0
+2021,2021-01-16,BKN,2021-01-16-00,James Harden,1,1,24.75,Jarrett Allen | Taurean Prince | Rodions Kurucs | Caris Levert,4,4,38.35,5,2.2,6,1.6,-0.6,0
+2021,2021-01-16,CLE,2021-01-16-00,Jarrett Allen | Taurean Prince,2,2,19.25,Dante Exum,1,1,3.833333333,3,-9.8,4,-7,2.8,1
+2021,2021-01-16,HOU,2021-01-16-00,Rodions Kurucs | Dante Exum | Victor Oladipo,3,3,24.43333333,James Harden,1,1,24.75,4,-1.3,7,7.6,8.9,1
+2021,2021-01-16,IND,2021-01-16-00,Caris Levert,1,1,18.5,Victor Oladipo,1,1,20,6,4.1,4,-3.7,-7.8,0
+2021,2021-01-22,CLE,2021-01-22-01,,0,0,0,Kevin Porter Jr.,1,0,,4,-7.7,2,-12.5,-4.8,1
+2021,2021-01-22,HOU,2021-01-22-01,Kevin Porter Jr.,1,0,,,0,0,0,3,-2.4,6,2.7,5.1,1
+2021,2021-02-08,DET,2021-02-08-01,Dennis Smith,1,1,3,Derrick Rose,1,1,14.2,2,-6,4,-1.5,4.5,0
+2021,2021-02-08,NYK,2021-02-08-01,Derrick Rose,1,1,14.2,Dennis Smith,1,1,3,4,-0.3,7,6.8,7.1,0
+2021,2021-03-13,DET,2021-03-13-00,Hamidou Diallo,1,1,11.90625,Sviatoslav Mykhailiuk,1,1,6.916666667,2,-3.5,4,-0.8,2.7,1
+2021,2021-03-13,OKC,2021-03-13-00,Sviatoslav Mykhailiuk,1,1,6.916666667,Hamidou Diallo,1,1,11.90625,5,-3.4,4,-10.1,-6.7,1
+2021,2021-03-17,MIA,2021-03-17-00,Trevor Ariza,1,0,,Meyers Leonard,1,1,3.333333333,9,7.5,4,-2.4,-9.9,1
+2021,2021-03-17,OKC,2021-03-17-00,Meyers Leonard,1,1,3.333333333,Trevor Ariza,1,0,,5,-6.5,3,-15.8,-9.3,1
+2021,2021-03-18,MIL,2021-03-18-00,,0,0,0,Torrey Craig,1,1,2.5,9,7.3,6,3.1,-4.2,1
+2021,2021-03-18,PHX,2021-03-18-00,Torrey Craig,1,1,2.5,,0,0,0,8,13.8,9,9.8,-4,0
+2021,2021-03-19,HOU,2021-03-19-00,D.J. Augustin | D.J. Wilson,2,2,9.718468468,Rodions Kurucs | P.J. Tucker,2,2,5.40625,0,-19.3,2,-4.1,15.2,1
+2021,2021-03-19,MIL,2021-03-19-00,Rodions Kurucs | P.J. Tucker,2,2,5.40625,D.J. Augustin | D.J. Wilson,2,2,9.718468468,9,7.3,6,3.1,-4.2,1
+2021,2021-03-22,LAC,2021-03-22-00,,0,0,0,Mfiondu Kabengele,1,1,1.173913043,4,0.7,8,12.8,12.1,1
+2021,2021-03-22,SAC,2021-03-22-00,Mfiondu Kabengele,1,1,1.173913043,,0,0,0,5,-1.1,4,-3.1,-2,1
+2021,2021-03-25,ATL,2021-03-25-10,Lou Williams,1,1,12.14285714,Rajon Rondo,1,1,3.925925926,8,8,7,3.3,-4.7,0
+2021,2021-03-25,BOS,2021-03-25-08|2021-03-25-16,Luke Kornet | Moritz Wagner | Evan Fournier,3,3,28.77384615,Javonte Green | Daniel Theis | Jeff Teague,3,3,20.50532213,4,0.9,7,7.9,7,0
+2021,2021-03-25,CHA,2021-03-25-13,Brad Wanamaker,1,1,4.743589744,,0,0,0,6,0.5,5,-1.7,-2.2,0
+2021,2021-03-25,CHI,2021-03-25-06|2021-03-25-08,Al-Farouq Aminu | Nikola Vučević | Javonte Green | Daniel Theis | Troy Brown Jr.,5,5,47.95413802,Wendell Carter Jr. | Otto Porter | Luke Kornet | Daniel Gafford | Chandler Hutchison,5,5,29.35407834,4,-1.6,3,-3.6,-2,0
+2021,2021-03-25,CLE,2021-03-25-17,Isaiah Hartenstein,1,1,3.466666667,JaVale McGee,1,1,8.03030303,4,-5.2,3,-5.2,0,0
+2021,2021-03-25,DAL,2021-03-25-19,Nicolò Melli | J.J. Redick,2,2,10.66422287,Wesley Iwundu | James Johnson,2,2,7.854572714,7,9.1,6,4.9,-4.2,0
+2021,2021-03-25,DEN,2021-03-25-15|2021-03-25-17,Gary Clark | Aaron Gordon | JaVale McGee,3,3,25.99030303,R.J. Hampton | Gary Harris | Isaiah Hartenstein,3,3,15.71087719,7,5.5,8,5.5,0,0
+2021,2021-03-25,DET,2021-03-25-18,Cory Joseph,1,1,6.568181818,Delon Wright,1,1,10.38888889,3,-2.5,4,-3.4,-0.9,1
+2021,2021-03-25,GSW,2021-03-25-13|2021-03-25-14,,0,0,0,Brad Wanamaker | Marquese Chriss,2,2,11.24358974,3,-8.6,5,-0.7,7.9,0
+2021,2021-03-25,HOU,2021-03-25-12,Avery Bradley | Kelly Olynyk,2,2,18.54651163,Victor Oladipo,1,1,20.82758621,1,-12.8,2,-5.6,7.2,1
+2021,2021-03-25,LAC,2021-03-25-10,Rajon Rondo,1,1,3.925925926,Lou Williams,1,1,12.14285714,5,5.7,8,10,4.3,1
+2021,2021-03-25,MIA,2021-03-25-09|2021-03-25-12,Nemanja Bjelica | Victor Oladipo,2,2,28.0198939,Maurice Harkless | Chris Silva | Avery Bradley | Kelly Olynyk,4,4,22.63742072,5,-0.9,6,-0.3,0.6,1
+2021,2021-03-25,NOP,2021-03-25-19,Wesley Iwundu | James Johnson,2,2,7.854572714,Nicolò Melli | J.J. Redick,2,2,10.66422287,5,2.8,5,-4.1,-6.9,0
+2021,2021-03-25,NYK,2021-03-25-05,Terrance Ferguson | Vincent Poirier,2,2,0.9538461538,Austin Rivers | Ignas Brazdeikis,2,2,7.833333333,5,0.2,5,4.7,4.5,0
+2021,2021-03-25,OKC,2021-03-25-05,Austin Rivers | Tony Bradley,2,2,12.78333333,George Hill,1,1,11.78571429,5,-5.4,1,-20.9,-15.5,1
+2021,2021-03-25,ORL,2021-03-25-06|2021-03-25-15|2021-03-25-16,Wendell Carter Jr. | Otto Porter | R.J. Hampton | Gary Harris | Jeff Teague,5,5,39.8521517,Al-Farouq Aminu | Nikola Vučević | Gary Clark | Aaron Gordon | Evan Fournier,5,5,67.62988893,2,-6.8,2,-13.4,-6.6,0
+2021,2021-03-25,PHI,2021-03-25-05,Ignas Brazdeikis | George Hill,2,2,12.28571429,Terrance Ferguson | Vincent Poirier | Tony Bradley,3,3,6.403846154,9,14.1,6,4.5,-9.6,0
+2021,2021-03-25,POR,2021-03-25-07,Norman Powell,1,1,19.5952381,Rodney Hood | Gary Trent Jr.,2,2,19.68806162,6,-2.7,5,3.4,6.1,0
+2021,2021-03-25,SAC,2021-03-25-09|2021-03-25-18,Maurice Harkless | Chris Silva | Delon Wright,3,3,14.47979798,Nemanja Bjelica | Cory Joseph,2,2,13.76048951,6,0.3,2,-7.4,-7.7,1
+2021,2021-03-25,SAS,2021-03-25-14,Marquese Chriss,1,1,6.5,,0,0,0,4,-4.4,4,-0.9,3.5,0
+2021,2021-03-25,TOR,2021-03-25-07|2021-03-25-20,Rodney Hood | Gary Trent Jr.,2,2,19.68806162,Norman Powell | Matt Thomas,2,2,22.32600733,1,-7.7,3,1.8,9.5,0
+2021,2021-03-25,UTA,2021-03-25-20,Matt Thomas,1,1,2.730769231,,0,0,0,6,6.2,8,13.8,7.6,0
+2021,2021-03-25,WAS,2021-03-25-08,Daniel Gafford | Chandler Hutchison,2,2,6.599078341,Moritz Wagner | Troy Brown Jr.,2,2,11.40571429,2,-8.8,5,-4.7,4.1,0
+2022,2022-01-03,CLE,2022-01-03-00,Rajon Rondo,1,1,3.055555556,Denzel Valentine,1,1,2.909090909,6,10.4,7,2.7,-7.7,0
+2022,2022-01-03,LAL,2022-01-03-00,,0,0,0,Rajon Rondo,1,1,3.055555556,4,-3.1,5,-1.6,1.5,0
+2022,2022-01-03,NYK,2022-01-03-00,Denzel Valentine,1,1,2.909090909,,0,0,0,5,0.5,6,2.1,1.6,1
+2022,2022-01-04,OKC,2022-01-04-00,Miye Oni,1,1,0.3125,,0,0,0,5,-1,1,-8.4,-7.4,0
+2022,2022-01-04,UTA,2022-01-04-00,,0,0,0,Miye Oni,1,1,0.3125,7,5.5,3,-3,-8.5,0
+2022,2022-01-13,ATL,2022-01-13-00,Kevin Knox,1,1,3.615384615,Solomon Hill | Cam Reddish,2,2,12.55656109,3,-8.7,7,6.3,15,0
+2022,2022-01-13,NYK,2022-01-13-00,Solomon Hill | Cam Reddish,2,2,12.55656109,Kevin Knox,1,1,3.615384615,7,2.8,3,-2.9,-5.7,1
+2022,2022-01-19,BOS,2022-01-19-01,Bol Bol | PJ Dozier,2,2,7.746031746,Juan Hernangomez,1,1,1.055555556,7,6.3,8,18.5,12.2,0
+2022,2022-01-19,DEN,2022-01-19-01,Bryn Forbes,1,1,9.075,Bol Bol | PJ Dozier,2,2,7.746031746,6,5.4,6,5.3,-0.1,0
+2022,2022-01-19,SAS,2022-01-19-01,Juan Hernangomez,1,1,1.055555556,Bryn Forbes,1,1,9.075,2,-7.6,3,-0.4,7.2,1
+2022,2022-02-04,LAC,2022-02-04-00,Robert Covington | Norman Powell,2,2,26.25416667,Eric Bledsoe | Keon Johnson | Justise Winslow,3,3,17.63843844,6,2,6,0.1,-1.9,1
+2022,2022-02-04,POR,2022-02-04-00,Eric Bledsoe | Keon Johnson | Justise Winslow,3,3,17.63843844,Robert Covington | Norman Powell,2,2,26.25416667,4,-3.2,4,-13,-9.8,1
+2022,2022-02-07,CLE,2022-02-07-00,Caris Levert,1,1,18.66666667,Ricky Rubio,1,1,13.08823529,7,1.5,4,-1.9,-3.4,0
+2022,2022-02-07,IND,2022-02-07-00,Ricky Rubio,1,1,13.08823529,Caris Levert,1,1,18.66666667,3,-8.1,3,-3.7,4.4,1
+2022,2022-02-08,IND,2022-02-08-00,Tyrese Haliburton | Buddy Hield | Tristan Thompson,3,3,34.82156863,Justin Holiday | Jeremy Lamb | Domantas Sabonis,3,3,37.01135642,3,-8.1,3,-2.6,5.5,1
+2022,2022-02-08,NOP,2022-02-08-01,CJ McCollum | Larry Nance Jr. | Tony Snell,3,3,30.02493283,Nickeil Alexander-Walker | Josh Hart | Didi Louzada | Tomas Satoransky,4,4,28.89585366,5,0,5,8.5,8.5,0
+2022,2022-02-08,POR,2022-02-08-01,Nickeil Alexander-Walker | Josh Hart | Didi Louzada | Tomas Satoransky,4,4,28.89585366,CJ McCollum | Larry Nance Jr. | Tony Snell,3,3,30.02493283,3,-6.2,4,-16.4,-10.2,1
+2022,2022-02-08,SAC,2022-02-08-00,Justin Holiday | Jeremy Lamb | Domantas Sabonis,3,3,37.01135642,Tyrese Haliburton | Buddy Hield | Tristan Thompson,3,3,34.82156863,2,-9.7,4,-3.5,6.2,1
+2022,2022-02-09,MIA,2022-02-09-01,,0,0,0,KZ Okpala,1,1,3.666666667,6,4.3,8,6.9,2.6,0
+2022,2022-02-09,OKC,2022-02-09-01,KZ Okpala,1,1,3.666666667,,0,0,0,3,-5.2,3,-9.7,-4.5,0
+2022,2022-02-09,POR,2022-02-09-00,Elijah Hughes | Joe Ingles,2,2,10.29365079,Tomas Satoransky | Nickeil Alexander-Walker,2,2,15.53,2,-8.4,4,-15.7,-7.3,1
+2022,2022-02-09,SAS,2022-02-09-00,Tomas Satoransky,1,1,2.75,Juan Hernangomez,1,1,1.130434783,4,3.1,5,0.7,-2.4,1
+2022,2022-02-09,UTA,2022-02-09-00,Nickeil Alexander-Walker | Juan Hernangomez,2,2,13.91043478,Elijah Hughes | Joe Ingles,2,2,10.29365079,4,-0.5,7,6.7,7.2,0
+2022,2022-02-10,BKN,2022-02-10-03,Seth Curry | Andre Drummond | Ben Simmons,3,2,,James Harden | Paul Millsap,2,2,25.91666667,1,-11.5,3,-5.8,5.7,0
+2022,2022-02-10,BOS,2022-02-10-00|2022-02-10-05|2022-02-10-20,Derrick White | Daniel Theis,2,2,22.79277865,Romeo Langford | Josh Richardson | Bruno Fernando | Enes Freedom | Dennis Schroder | Bol Bol | PJ Dozier,7,7,41.12961245,8,18.5,8,10.2,-8.3,0
+2022,2022-02-10,CHA,2022-02-10-12,Montrezl Harrell,1,1,14.06521739,Vernon Carey Jr. | Ish Smith,2,2,6.540540541,2,-7.6,4,2.8,10.4,0
+2022,2022-02-10,DAL,2022-02-10-01,Davis Bertans | Spencer Dinwiddie,2,2,18.34224599,Kristaps Porzingis,1,1,19.23529412,6,5.4,7,0.7,-4.7,0
+2022,2022-02-10,DET,2022-02-10-09,Marvin Bagley III,1,1,9.266666667,Josh Jackson | Trey Lyles,2,2,17.50829563,1,-10,6,-2.8,7.2,0
+2022,2022-02-10,HOU,2022-02-10-05,Bruno Fernando | Enes Freedom | Dennis Schroder,3,3,18.9744898,Daniel Theis,1,1,8.384615385,3,-9,1,-11.6,-2.6,0
+2022,2022-02-10,IND,2022-02-10-08,Jalen Smith,1,1,6.034482759,Torrey Craig,1,1,6.450980392,2,-10.6,3,-2.6,8,1
+2022,2022-02-10,LAC,2022-02-10-09,Rodney Hood | Semi Ojeleye,2,2,6.157692308,Serge Ibaka,1,1,6.628571429,5,-3.4,7,4.1,7.5,1
+2022,2022-02-10,MIL,2022-02-10-09,Serge Ibaka,1,1,6.628571429,Rodney Hood | Semi Ojeleye | Donte DiVincenzo,3,3,13.3341629,8,6.7,7,6.5,-0.2,0
+2022,2022-02-10,ORL,2022-02-10-20,Bol Bol | PJ Dozier,2,2,7.746031746,,0,0,0,5,-2.8,3,-8.2,-5.4,0
+2022,2022-02-10,PHI,2022-02-10-03,James Harden | Paul Millsap,2,2,25.91666667,Seth Curry | Andre Drummond | Ben Simmons,3,2,,6,3.2,8,4.4,1.2,0
+2022,2022-02-10,PHX,2022-02-10-08|2022-02-10-13,Torrey Craig | Aaron Holiday,2,2,12.57293161,Jalen Smith,1,1,6.034482759,9,6.3,7,6.2,-0.1,0
+2022,2022-02-10,SAC,2022-02-10-09,Josh Jackson | Trey Lyles | Donte DiVincenzo,3,3,24.68476621,Marvin Bagley III,1,1,9.266666667,3,-9.6,3,-6.4,3.2,1
+2022,2022-02-10,SAS,2022-02-10-00|2022-02-10-19,Romeo Langford | Josh Richardson | Goran Dragic,3,3,22.40909091,Derrick White | Drew Eubanks | Thaddeus Young,3,3,25.13814757,3,-0.4,5,0.7,1.1,1
+2022,2022-02-10,TOR,2022-02-10-19,Drew Eubanks | Thaddeus Young,2,2,10.7299843,Goran Dragic,1,1,8,8,6.3,3,-5.7,-12,0
+2022,2022-02-10,WAS,2022-02-10-01|2022-02-10-12|2022-02-10-13,Kristaps Porzingis | Vernon Carey Jr. | Ish Smith,3,3,25.77583466,Davis Bertans | Spencer Dinwiddie | Montrezl Harrell | Aaron Holiday,4,4,38.5294146,2,-8.3,4,-0.1,8.2,0
+2023,2023-01-05,BOS,2023-01-05-00,,0,0,0,Noah Vonleh,1,1,1.086956522,5,0.6,8,5,4.4,0
+2023,2023-01-05,SAS,2023-01-05-00,Noah Vonleh,1,1,1.086956522,,0,0,0,3,-6.5,2,-7.7,-1.2,0
+2023,2023-01-23,LAL,2023-01-23-00,Rui Hachimura,1,1,13,Kendrick Nunn,1,1,6.717948718,6,1.6,4,-3.4,-5,1
+2023,2023-01-23,WAS,2023-01-23-00,Kendrick Nunn,1,1,6.717948718,Rui Hachimura,1,1,13,5,1.6,6,2.3,0.7,0
+2023,2023-02-06,BKN,2023-02-06-00,Spencer Dinwiddie | Dorian Finney-Smith,2,2,26.86084906,Kyrie Irving | Markieff Morris,2,2,30.65555556,5,-2.7,3,-7.7,-5,1
+2023,2023-02-06,DAL,2023-02-06-00,Kyrie Irving | Markieff Morris,2,2,30.65555556,Spencer Dinwiddie | Dorian Finney-Smith,2,2,26.86084906,4,-1.4,4,2.1,3.5,0
+2023,2023-02-07,BKN,2023-02-07-00,,0,0,0,Kessler Edwards,1,1,1.071428571,5,-2.7,4,-5.7,-3,1
+2023,2023-02-07,MIA,2023-02-07-02,,0,0,0,Dewayne Dedmon,1,1,5.7,5,-0.7,4,-6.1,-5.4,0
+2023,2023-02-07,SAC,2023-02-07-00,Kessler Edwards,1,1,1.071428571,,0,0,0,5,1.3,7,1.8,0.5,0
+2023,2023-02-07,SAS,2023-02-07-02,Dewayne Dedmon,1,1,5.7,,0,0,0,1,-14.1,2,-9.3,4.8,1
+2023,2023-02-09,ATL,2023-02-09-07|2023-02-09-09,Saddiq Bey | Bruno Fernando | Garrison Mathews,3,3,23.64699476,Justin Holiday | Frank Kaminsky,2,2,7.230769231,4,0.4,5,1.8,1.4,0
+2023,2023-02-09,BKN,2023-02-09-10,Mikal Bridges | Cameron Johnson,2,2,31.1144958,Kevin Durant | T.J. Warren,2,2,39.19230769,5,-2.6,4,-4.6,-2,1
+2023,2023-02-09,BOS,2023-02-09-05,Mike Muscala,1,1,6.162790698,Justin Jackson,1,1,0.8695652174,6,3.8,6,1.7,-2.1,0
+2023,2023-02-09,CHA,2023-02-09-00|2023-02-09-01,Reggie Jackson | Sviatoslav Mykhailiuk,2,2,12.5,Mason Plumlee | Jalen McDaniels,2,2,22.85714286,3,-7.6,5,-2.6,5,0
+2023,2023-02-09,DEN,2023-02-09-14,Thomas Bryant,1,1,12.09756098,Bones Hyland | Davon Reed,2,2,14.40952381,6,5.7,8,4.6,-1.1,0
+2023,2023-02-09,DET,2023-02-09-07,James Wiseman,1,1,6.904761905,Saddiq Bey | Kevin Knox,2,2,20.46978022,2,-10.2,1,-6.3,3.9,0
+2023,2023-02-09,GSW,2023-02-09-07,Gary Payton II,1,1,4.066666667,James Wiseman,1,1,6.904761905,6,3.2,6,4.3,1.1,0
+2023,2023-02-09,HOU,2023-02-09-03|2023-02-09-09,John Wall | Danny Green | Justin Holiday | Frank Kaminsky,4,4,21.58371041,Eric Gordon | Bruno Fernando | Garrison Mathews,3,3,21.90517807,3,-7.8,2,-10.3,-2.5,0
+2023,2023-02-09,IND,2023-02-09-10,George Hill | Serge Ibaka | Jordan Nwora,3,3,15.15131579,,0,0,0,2,-7.2,4,-3,4.2,0
+2023,2023-02-09,LAC,2023-02-09-00|2023-02-09-03|2023-02-09-14,Mason Plumlee | Eric Gordon | Bones Hyland,3,3,37.41248734,Reggie Jackson | John Wall | Luke Kennard,3,3,30.06612799,7,6.6,4,-2.3,-8.9,0
+2023,2023-02-09,LAL,2023-02-09-14|2023-02-09-16,Davon Reed | Mo Bamba | D'Angelo Russell | Malik Beasley | Jarred Vanderbilt,5,5,49.16120361,Thomas Bryant | Patrick Beverley | Damian Jones | Juan Toscano-Anderson | Russell Westbrook,5,5,39.60140713,5,-2.1,7,3.1,5.2,1
+2023,2023-02-09,MEM,2023-02-09-03,Luke Kennard,1,1,7.828571429,Danny Green,1,1,3,2,-5,5,2.5,7.5,0
+2023,2023-02-09,MIL,2023-02-09-10,Jae Crowder,1,0,,George Hill | Serge Ibaka | Jordan Nwora,3,3,15.15131579,9,9.6,9,11.3,1.7,0
+2023,2023-02-09,MIN,2023-02-09-16,Nickeil Alexander-Walker | Mike Conley,2,2,17.05426357,D'Angelo Russell,1,1,17.90740741,6,3.4,4,-4.4,-7.8,0
+2023,2023-02-09,NOP,2023-02-09-06,Josh Richardson,1,1,11.45238095,Devonte' Graham,1,1,5.283018868,3,-1.7,3,-6.7,-5,0
+2023,2023-02-09,NYK,2023-02-09-01,Josh Hart,1,1,9.549019608,Sviatoslav Mykhailiuk | Ryan Arcidiacono | Cam Reddish,3,3,10.28811189,5,-2.1,9,10.5,12.6,0
+2023,2023-02-09,OKC,2023-02-09-05|2023-02-09-08,Justin Jackson | Dario Saric,2,2,6.680376028,Mike Muscala | Darius Bazley,2,2,11.60723514,5,1.8,4,4.9,3.1,0
+2023,2023-02-09,ORL,2023-02-09-14,Patrick Beverley,1,1,6.4,Mo Bamba,1,1,7.25,5,-1.5,4,-3.3,-1.8,0
+2023,2023-02-09,PHI,2023-02-09-01,Jalen McDaniels,1,1,10.625,Matisse Thybulle,1,1,2.653061224,7,2.8,7,5.8,3,0
+2023,2023-02-09,PHX,2023-02-09-08|2023-02-09-10,Darius Bazley | Kevin Durant | T.J. Warren,3,3,44.63675214,Dario Saric | Mikal Bridges | Cameron Johnson | Jae Crowder,4,3,,8,5.2,7,8.2,3,0
+2023,2023-02-09,POR,2023-02-09-01|2023-02-09-07,Ryan Arcidiacono | Cam Reddish | Matisse Thybulle | Kevin Knox,4,4,16.96864564,Josh Hart | Gary Payton II,2,2,13.61568627,6,0.1,4,-6,-6.1,0
+2023,2023-02-09,SAS,2023-02-09-06|2023-02-09-18,Devonte' Graham | Khem Birch,2,2,7.433018868,Josh Richardson | Jakob Poeltl,2,2,23.53933747,0,-16.3,2,-11.1,5.2,1
+2023,2023-02-09,TOR,2023-02-09-18,Jakob Poeltl,1,1,12.08695652,Khem Birch,1,1,2.15,6,4.3,6,-1.4,-5.7,0
+2023,2023-02-09,UTA,2023-02-09-16,Damian Jones | Juan Toscano-Anderson | Russell Westbrook,3,3,21.10384615,Malik Beasley | Jarred Vanderbilt | Nickeil Alexander-Walker | Mike Conley,4,4,38.74377406,5,-1.3,4,-3.2,-1.9,0
+2024,2023-12-30,NYK,2023-12-30-02,Precious Achiuwa | OG Anunoby | Malachi Flynn,3,3,27.89562724,R.J. Barrett | Immanuel Quickley,2,2,33.23076923,5,-0.9,8,12.5,13.4,0
+2024,2023-12-30,TOR,2023-12-30-02,R.J. Barrett | Immanuel Quickley,2,2,33.23076923,Precious Achiuwa | OG Anunoby | Malachi Flynn,3,3,27.89562724,3,-0.6,4,-1.2,-0.6,1
+2024,2024-01-14,DET,2024-01-14-00,Danilo Gallinari | Mike Muscala,2,2,10.91987179,Marvin Bagley | Isaiah Livers,2,2,15.14882943,1,-10.5,3,-3.1,7.4,0
+2024,2024-01-14,WAS,2024-01-14-00,Marvin Bagley | Isaiah Livers,2,2,15.14882943,Danilo Gallinari | Mike Muscala,2,2,10.91987179,2,-10.3,2,-6,4.3,0
+2024,2024-01-17,IND,2024-01-17-01,Pascal Siakam,1,1,22.17948718,Bruce Brown | Jordan Nwora,2,2,17.28282828,7,4.5,4,-1,-5.5,0
+2024,2024-01-17,NOP,2024-01-17-00,,0,0,0,Kira Lewis Jr.,1,1,2.933333333,7,11.1,5,0.5,-10.6,0
+2024,2024-01-17,TOR,2024-01-17-01,Bruce Brown | Kira Lewis Jr. | Jordan Nwora,3,3,20.21616162,Pascal Siakam,1,1,22.17948718,3,-3.4,2,-11.9,-8.5,1
+2024,2024-01-23,CHA,2024-01-23-02,Kyle Lowry,1,1,8.189189189,Terry Rozier,1,1,23.2,3,-11.2,0,-16.5,-5.3,1
+2024,2024-01-23,MIA,2024-01-23-02,Terry Rozier,1,1,23.2,Kyle Lowry,1,1,8.189189189,5,-2.5,4,-2.8,-0.3,0
+2024,2024-02-01,HOU,2024-02-01-00,Steven Adams,1,0,,Victor Oladipo,1,0,,3,-3.3,3,-4.4,-1.1,0
+2024,2024-02-01,MEM,2024-02-01-00,Victor Oladipo,1,0,,Steven Adams,1,0,,4,-5.3,2,-11.6,-6.3,1
+2024,2024-02-07,BOS,2024-02-07-00,Xavier Tillman Sr.,1,1,6,Lamar Stevens,1,1,2.789473684,7,9.1,9,19.4,10.3,1
+2024,2024-02-07,MEM,2024-02-07-00,Lamar Stevens,1,1,2.789473684,Xavier Tillman Sr.,1,1,6,3,-10.3,2,-9.2,1.1,1
+2024,2024-02-08,BKN,2024-02-08-07|2024-02-08-23,Dennis Schroder | Thaddeus Young | Keita Bates-Diop | Jordan Goodwin,4,4,28.05433471,Spencer Dinwiddie | Royce O'Neale,2,2,20.01190476,4,1.1,4,-4.8,-5.9,0
+2024,2024-02-08,BOS,2024-02-08-27|2024-02-08-28,Jaden Springer,1,1,4,Dalano Banton,1,1,2.333333333,7,8,9,19.4,11.4,1
+2024,2024-02-08,CHA,2024-02-08-17|2024-02-08-31,Seth Curry | Grant Williams | Davis Bertans | Tre Mann | Vasilije Micić,5,5,22.40800145,P.J. Washington | Gordon Hayward,2,2,28.11636364,1,-12.6,5,-4.4,8.2,1
+2024,2024-02-08,DAL,2024-02-08-17|2024-02-08-21,P.J. Washington | Daniel Gafford,2,2,24.52525253,Seth Curry | Grant Williams | Richaun Holmes,3,3,15.7967417,4,-6.5,5,1.4,7.9,0
+2024,2024-02-08,DET,2024-02-08-00|2024-02-08-02|2024-02-08-09|2024-02-08-26,Simone Fontecchio | Danuel House | Ryan Arcidiacono | Malachi Flynn | Evan Fournier | Quentin Grimes | Troy Brown Jr. | Shake Milton,8,8,37.42611125,Kevin Knox | Bojan Bogdanovic | Alec Burks | Monte Morris,4,4,44.43025935,3,-3,1,-8.5,-5.5,0
+2024,2024-02-08,GSW,2024-02-08-12,,0,0,0,Cory Joseph,1,1,2.423076923,5,5.9,8,7.3,1.4,0
+2024,2024-02-08,IND,2024-02-08-12|2024-02-08-18,Cory Joseph | Furkan Korkmaz | Doug McDermott,3,3,10.93736264,Buddy Hield,1,1,11.98076923,5,0.7,6,2.2,1.5,0
+2024,2024-02-08,MEM,2024-02-08-23,Chimezie Metu | Yuta Watanabe,2,2,8.586206897,David Roddy,1,1,8.395833333,3,-10.3,3,-8,2.3,1
+2024,2024-02-08,MIL,2024-02-08-24|2024-02-08-29,Patrick Beverley,1,1,6.255319149,Cameron Payne | Robin Lopez,2,2,7.316489362,5,1.7,8,12.3,10.6,0
+2024,2024-02-08,MIN,2024-02-08-26,Monte Morris,1,1,4.5,Troy Brown Jr. | Shake Milton,2,2,8.846372688,5,5.7,7,9.8,4.1,0
+2024,2024-02-08,NYK,2024-02-08-09,Bojan Bogdanovic | Alec Burks,2,2,32.73671096,Ryan Arcidiacono | Malachi Flynn | Evan Fournier | Quentin Grimes,4,4,15.44444444,9,13.1,3,-7.3,-20.4,0
+2024,2024-02-08,OKC,2024-02-08-31,Gordon Hayward,1,1,14.48,Davis Bertans | Tre Mann | Vasilije Micić,3,3,10.0025641,7,6.1,7,6.8,0.7,0
+2024,2024-02-08,PHI,2024-02-08-02|2024-02-08-18|2024-02-08-24|2024-02-08-27,Buddy Hield | Cameron Payne,2,2,18.17225859,Danuel House | Furkan Korkmaz | Marcus Morris | Patrick Beverley | Jaden Springer,5,5,23.68057466,3,-8.9,5,-3.8,5.1,0
+2024,2024-02-08,PHX,2024-02-08-23,Royce O'Neale | David Roddy,2,2,15.82440476,Keita Bates-Diop | Jordan Goodwin | Chimezie Metu | Yuta Watanabe,4,4,17.99774536,7,7.1,5,1.4,-5.7,0
+2024,2024-02-08,POR,2024-02-08-28,Dalano Banton,1,1,2.333333333,,0,0,0,4,-3.3,2,-7.2,-3.9,0
+2024,2024-02-08,SAC,2024-02-08-29,Robin Lopez,1,1,1.125,,0,0,0,6,-0.4,5,0.3,0.7,0
+2024,2024-02-08,SAS,2024-02-08-18,Marcus Morris,1,1,6.675675676,Doug McDermott,1,1,6,3,-5.9,3,-4.5,1.4,0
+2024,2024-02-08,TOR,2024-02-08-03|2024-02-08-07,Ochai Agbaji | Kelly Olynyk | Spencer Dinwiddie,3,3,26.07588235,Kira Lewis Jr. | Otto Porter Jr. | Dennis Schroder | Thaddeus Young,4,4,23.99279625,2,-11.9,5,-2.9,9,0
+2024,2024-02-08,UTA,2024-02-08-00|2024-02-08-03,Kevin Knox | Kira Lewis Jr. | Otto Porter Jr.,3,3,12.54354839,Simone Fontecchio | Ochai Agbaji | Kelly Olynyk,3,3,22.39254902,4,-3.7,2,-6.1,-2.4,0
+2024,2024-02-08,WAS,2024-02-08-21,Richaun Holmes,1,1,3.391304348,Daniel Gafford,1,1,10.88888889,2,-8,0,-13.4,-5.4,0
+2025,2024-12-15,BKN,2024-12-15-01,Reece Beekman | De'Anthony Melton,2,2,11.33333333,Dennis Schroder,1,1,18.43478261,4,-6.1,3,-9.5,-3.4,1
+2025,2024-12-15,GSW,2024-12-15-01,Dennis Schroder,1,1,18.43478261,Reece Beekman | De'Anthony Melton,2,2,11.33333333,3,-3.4,4,-6.1,-2.7,0
+2025,2024-12-15,IND,2024-12-15-03,Thomas Bryant,1,1,4.1,,0,0,0,5,-1.7,7,4.5,6.2,0
+2025,2024-12-15,MIA,2024-12-15-03,,0,0,0,Thomas Bryant,1,1,4.1,7,6.4,4,-4.3,-10.7,0
+2025,2024-12-29,BKN,2024-12-29-00,Maxwell Lewis | D'Angelo Russell,2,2,12.95073892,Dorian Finney-Smith | Shake Milton,2,2,17.77037037,3,-8.9,2,-13.4,-4.5,1
+2025,2024-12-29,LAL,2024-12-29-00,Dorian Finney-Smith | Shake Milton,2,2,17.77037037,Maxwell Lewis | D'Angelo Russell,2,2,12.95073892,6,-1.2,5,-1.7,-0.5,0
+2025,2025-01-15,CHA,2025-01-15-00,Josh Okogie,1,1,6,Nick Richards,1,1,8.904761905,1,-6.4,3,-2.6,3.8,0
+2025,2025-01-15,PHX,2025-01-15-00,Nick Richards,1,1,8.904761905,Josh Okogie,1,1,6,4,-1.9,6,1.7,3.6,0
+2025,2025-02-01,LAC,2025-02-01-00,Drew Eubanks | Patty Mills,2,2,10.16375199,Mohamed Bamba | P.J. Tucker,2,1,,7,13,4,-2.9,-15.9,1
+2025,2025-02-01,UTA,2025-02-01-00,Mohamed Bamba | P.J. Tucker,2,1,,Drew Eubanks | Patty Mills,2,2,10.16375199,1,-11.1,3,-5.3,5.8,1
+2025,2025-02-02,DAL,2025-02-02-00,Max Christie | Anthony Davis,2,2,34.21635611,Luka Doncic | Maxi Kleber | Markieff Morris,3,3,32.88006112,4,-2.1,6,0.7,2.8,1
+2025,2025-02-02,LAL,2025-02-02-00,Luka Doncic | Maxi Kleber | Markieff Morris,3,3,32.88006112,Max Christie | Anthony Davis | Jalen Hood-Schifino,3,3,36.21635611,8,9.5,8,9.2,-0.3,0
+2025,2025-02-02,UTA,2025-02-02-00,Jalen Hood-Schifino,1,1,2,,0,0,0,2,-8.9,3,-5.3,3.6,1
+2025,2025-02-03,CHI,2025-02-03-00,Kevin Huerter | Zach Collins | Tre Jones,3,3,16.89221115,Zach LaVine,1,1,23.97619048,3,-5.9,3,-5.8,0.1,0
+2025,2025-02-03,SAC,2025-02-03-00,Zach LaVine | Sidy Cissoko,2,2,25.27030812,Kevin Huerter | De'Aaron Fox | Jordan McLaughlin,3,3,34.73110004,5,-4.1,6,2.7,6.8,1
+2025,2025-02-03,SAS,2025-02-03-00,De'Aaron Fox | Jordan McLaughlin,2,2,26.87063492,Zach Collins | Tre Jones | Sidy Cissoko,3,3,10.32586368,3,-5.1,3,-4.4,0.7,1
+2025,2025-02-04,DAL,2025-02-04-00,Caleb Martin,1,1,9.064516129,Quentin Grimes,1,1,10.21276596,4,-4.5,6,-0.6,3.9,1
+2025,2025-02-04,PHI,2025-02-04-00,Quentin Grimes,1,1,10.21276596,Caleb Martin,1,1,9.064516129,4,-3.7,1,-8.7,-5,1
+2025,2025-02-05,NOP,2025-02-05-01,,0,0,0,Daniel Theis,1,1,4.263157895,4,-4.2,5,-2.8,1.4,1
+2025,2025-02-05,OKC,2025-02-05-01,Daniel Theis,1,1,4.263157895,,0,0,0,7,12.3,8,11.1,-1.2,0
+2025,2025-02-05,SAC,2025-02-05-00,Jonas Valanciunas,1,1,11.51020408,Sidy Cissoko,1,1,1.294117647,5,-4.4,7,7,11.4,1
+2025,2025-02-05,WAS,2025-02-05-00,Sidy Cissoko,1,1,1.294117647,Jonas Valanciunas,1,1,11.51020408,2,-15.3,2,-6.4,8.9,1
+2025,2025-02-06,ATL,2025-02-06-01|2025-02-06-04|2025-02-06-05,Bones Hyland | Terance Mann | Caris LeVert | Georges Niang,4,4,32.16304354,Bogdan Bogdanovic | De'Andre Hunter | Cody Zeller,3,2,,1,-8.3,5,-1.1,7.2,0
+2025,2025-02-06,BOS,2025-02-06-06,,0,0,0,Jaden Springer,1,1,1.730769231,7,7.1,8,9.1,2,0
+2025,2025-02-06,CHA,2025-02-06-09,Jusuf Nurkic,1,1,8.6,Cody Martin | Vasilije Micić,2,2,15.31837607,2,-3.8,2,-18.2,-14.4,0
+2025,2025-02-06,CLE,2025-02-06-04,De'Andre Hunter,1,1,18.97297297,Caris LeVert | Georges Niang,2,2,18.93601651,6,11.8,10,18.3,6.5,0
+2025,2025-02-06,DET,2025-02-06-22,Dennis Schroder | Lindy Waters III,2,2,19.92553191,,0,0,0,4,-0.6,9,13.6,14.2,0
+2025,2025-02-06,GSW,2025-02-06-22,Jimmy Butler,1,1,17.04,Dennis Schroder | Lindy Waters III | Kyle Anderson | Andrew Wiggins,4,4,42.73367145,5,-2.8,8,13.9,16.7,0
+2025,2025-02-06,HOU,2025-02-06-05|2025-02-06-06,Cody Zeller | Jaden Springer,2,1,,,0,0,0,5,0.1,5,-1,-1.1,0
+2025,2025-02-06,IND,2025-02-06-07,,0,0,0,James Wiseman,1,1,6,7,3.4,6,5,1.6,0
+2025,2025-02-06,LAC,2025-02-06-00|2025-02-06-01,MarJon Beauchamp | Bogdan Bogdanovic,2,2,12,Kevin Porter Jr. | Bones Hyland | Terance Mann,3,3,22.53813814,5,1,4,-0.2,-1.2,1
+2025,2025-02-06,MEM,2025-02-06-11,Marvin Bagley | Johnny Davis,2,2,7.247678019,Jake LaRavia | Marcus Smart,2,2,15.98208287,9,10.4,3,-4.1,-14.5,0
+2025,2025-02-06,MIA,2025-02-06-22,Kyle Anderson | Andrew Wiggins | Davion Mitchell,3,3,29.14904863,Jimmy Butler | Josh Richardson,2,2,21.04,5,-4.2,3,-4,0.2,0
+2025,2025-02-06,MIL,2025-02-06-00|2025-02-06-08,Kevin Porter Jr. | Jericho Sims | Kyle Kuzma,3,3,26.13963675,MarJon Beauchamp | Delon Wright | A.J. Johnson | Khris Middleton,4,4,19.96583851,5,-0.5,7,2.8,3.3,0
+2025,2025-02-06,NOP,2025-02-06-10,Bruce Brown | Kelly Olynyk,2,2,15.51388889,Brandon Ingram,1,1,22.22222222,3,-7.3,5,-2.8,4.5,1
+2025,2025-02-06,NYK,2025-02-06-08,Delon Wright,1,1,2.5,Jericho Sims,1,1,1.641025641,8,6.8,6,-6.3,-13.1,0
+2025,2025-02-06,PHI,2025-02-06-12|2025-02-06-18,Jared Butler,1,1,6.875,K.J. Martin | Reggie Jackson,2,2,10.80376344,5,-2.3,1,-9.7,-7.4,1
+2025,2025-02-06,PHX,2025-02-06-09,Cody Martin | Vasilije Micić,2,2,15.31837607,Jusuf Nurkic,1,1,8.6,5,-2.1,3,-4.3,-2.2,0
+2025,2025-02-06,SAC,2025-02-06-11,Jake LaRavia,1,1,7.29787234,Colby Jones | Alex Len,2,2,2.527777778,5,-4.8,7,7,11.8,1
+2025,2025-02-06,SAS,2025-02-06-08,Patrick Baldwin Jr.,1,1,2.136363636,,0,0,0,3,-7.7,3,-4.3,3.4,1
+2025,2025-02-06,TOR,2025-02-06-07|2025-02-06-10|2025-02-06-22,James Wiseman | Brandon Ingram | P.J. Tucker,3,2,,Bruce Brown | Kelly Olynyk | Davion Mitchell,3,3,21.85479798,6,1.1,3,-6.8,-7.9,0
+2025,2025-02-06,UTA,2025-02-06-22,K.J. Martin | Josh Richardson,2,2,10.41666667,P.J. Tucker,1,0,,2,-8.3,3,-7.1,1.2,1
+2025,2025-02-06,WAS,2025-02-06-08|2025-02-06-11|2025-02-06-18,A.J. Johnson | Khris Middleton | Marcus Smart | Colby Jones | Alex Len | Reggie Jackson,6,6,31.06492359,Kyle Kuzma | Patrick Baldwin Jr. | Marvin Bagley | Johnny Davis | Jared Butler,5,5,31.44654165,3,-12.8,2,-6.4,6.4,1
