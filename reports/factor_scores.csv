@@ -1,0 +1,109 @@
+target,sample,model,n,auc,brier,lo,hi,delta_low,delta_high
+Margin,All,Baseline,354,0.500000,0.250298,,,,
+Margin,All,Scoring,354,0.503286,0.254523,0.448880,0.563982,-0.011814,0.046583
+Margin,All,Strength,354,0.732238,0.211937,0.666151,0.783298,0.202768,0.298251
+Margin,All,Timing,354,0.478091,0.252905,0.450607,0.503312,-0.018537,-0.001899
+Margin,All,Turnover,354,0.510329,0.251377,0.480923,0.542935,-0.000875,0.046368
+Margin,All,Franchise,354,0.524100,0.253641,0.445426,0.593754,-0.023297,0.023540
+Margin,All,All,354,0.743349,0.209773,0.667383,0.797996,-0.021566,0.047462
+Margin,All,Without Scoring,354,0.731142,0.215628,,,,
+Margin,All,Without Strength,354,0.490141,0.261137,,,,
+Margin,All,Without Timing,354,0.752739,0.205954,,,,
+Margin,All,Without Turnover,354,0.725196,0.219397,,,,
+Margin,All,Without Franchise,354,0.739593,0.207045,,,,
+Margin,Isolated,Baseline,202,0.500000,0.252719,,,,
+Margin,Isolated,Scoring,202,0.486447,0.254968,0.422756,0.565116,-0.008668,0.056339
+Margin,Isolated,Strength,202,0.709100,0.216125,0.635249,0.785108,0.182645,0.312978
+Margin,Isolated,Timing,202,0.477251,0.254643,0.416371,0.525444,-0.022224,0.008516
+Margin,Isolated,Turnover,202,0.531462,0.252801,0.467033,0.605348,0.007470,0.055434
+Margin,Isolated,Franchise,202,0.463214,0.262199,0.352745,0.567515,-0.057035,-0.001938
+Margin,Isolated,All,202,0.699903,0.214029,0.607747,0.797468,-0.035905,0.026218
+Margin,Isolated,Without Scoring,202,0.681510,0.222493,,,,
+Margin,Isolated,Without Strength,202,0.453049,0.263063,,,,
+Margin,Isolated,Without Timing,202,0.704743,0.212230,,,,
+Margin,Isolated,Without Turnover,202,0.669894,0.227470,,,,
+Margin,Isolated,Without Franchise,202,0.725073,0.204563,,,,
+Margin,Known scoring,Baseline,315,0.500000,0.249527,,,,
+Margin,Known scoring,Scoring,315,0.518014,0.249064,,,,
+Margin,Known scoring,Strength,315,0.726781,0.209672,,,,
+Margin,Known scoring,Timing,315,0.490993,0.251278,,,,
+Margin,Known scoring,Turnover,315,0.485588,0.252150,,,,
+Margin,Known scoring,Franchise,315,0.526621,0.252213,,,,
+Margin,Known scoring,All,315,0.746197,0.203657,,,,
+Margin,Known scoring,Without Scoring,315,0.725380,0.214134,,,,
+Margin,Known scoring,Without Strength,315,0.500000,0.256254,,,,
+Margin,Known scoring,Without Timing,315,0.755805,0.200885,,,,
+Margin,Known scoring,Without Turnover,315,0.737790,0.209366,,,,
+Margin,Known scoring,Without Franchise,315,0.742994,0.201962,,,,
+Winning record,All,Baseline,354,0.500000,0.234670,,,,
+Winning record,All,Scoring,354,0.524511,0.239583,0.472500,0.588095,-0.023792,0.007927
+Winning record,All,Strength,354,0.819477,0.170799,0.791351,0.843089,0.125349,0.207061
+Winning record,All,Timing,354,0.490229,0.238495,0.431436,0.558707,-0.015157,0.001495
+Winning record,All,Turnover,354,0.626698,0.222935,0.590208,0.675316,-0.010125,0.034735
+Winning record,All,Franchise,354,0.521530,0.238199,0.477436,0.565816,-0.022089,-0.005613
+Winning record,All,All,354,0.800265,0.181251,0.775402,0.828152,-0.043760,0.006741
+Winning record,All,Without Scoring,354,0.810202,0.176562,,,,
+Winning record,All,Without Strength,354,0.631666,0.228872,,,,
+Winning record,All,Without Timing,354,0.807552,0.176911,,,,
+Winning record,All,Without Turnover,354,0.789665,0.185922,,,,
+Winning record,All,Without Franchise,354,0.813183,0.175974,,,,
+Winning record,Isolated,Baseline,202,0.500000,0.238616,,,,
+Winning record,Isolated,Scoring,202,0.522659,0.240632,0.435116,0.631514,-0.022378,0.014846
+Winning record,Isolated,Strength,202,0.806647,0.178529,0.771205,0.842843,0.135322,0.201313
+Winning record,Isolated,Timing,202,0.506042,0.241000,0.426537,0.575836,-0.007833,0.017143
+Winning record,Isolated,Turnover,202,0.629909,0.227357,0.565989,0.695549,-0.016439,0.043194
+Winning record,Isolated,Franchise,202,0.450655,0.247872,0.379230,0.546523,-0.045076,-0.006535
+Winning record,Isolated,All,202,0.790534,0.186267,0.738416,0.840643,-0.046412,0.020993
+Winning record,Isolated,Without Scoring,202,0.794562,0.185094,,,,
+Winning record,Isolated,Without Strength,202,0.624371,0.236273,,,,
+Winning record,Isolated,Without Timing,202,0.785498,0.183837,,,,
+Winning record,Isolated,Without Turnover,202,0.780463,0.191170,,,,
+Winning record,Isolated,Without Franchise,202,0.818731,0.177970,,,,
+Winning record,Known scoring,Baseline,315,0.500000,0.236389,,,,
+Winning record,Known scoring,Scoring,315,0.551106,0.235158,,,,
+Winning record,Known scoring,Strength,315,0.842720,0.164339,,,,
+Winning record,Known scoring,Timing,315,0.522111,0.238315,,,,
+Winning record,Known scoring,Turnover,315,0.626199,0.225049,,,,
+Winning record,Known scoring,Franchise,315,0.531081,0.238341,,,,
+Winning record,Known scoring,All,315,0.832290,0.167224,,,,
+Winning record,Known scoring,Without Scoring,315,0.833125,0.168120,,,,
+Winning record,Known scoring,Without Strength,315,0.650814,0.221952,,,,
+Winning record,Known scoring,Without Timing,315,0.837297,0.164440,,,,
+Winning record,Known scoring,Without Turnover,315,0.825198,0.171426,,,,
+Winning record,Known scoring,Without Franchise,315,0.849395,0.162588,,,,
+Wins,All,Baseline,354,0.500000,0.248301,,,,
+Wins,All,Scoring,354,0.515744,0.254484,0.444206,0.566271,-0.007419,0.021016
+Wins,All,Strength,354,0.755725,0.201688,0.704290,0.808949,0.168572,0.301263
+Wins,All,Timing,354,0.503658,0.249740,0.444104,0.546796,-0.015432,0.008721
+Wins,All,Turnover,354,0.503181,0.249038,0.444995,0.558813,-0.006036,0.012864
+Wins,All,Franchise,354,0.465013,0.256850,0.399843,0.532933,-0.055659,-0.008174
+Wins,All,All,354,0.723282,0.210352,0.671776,0.778042,-0.052632,-0.012683
+Wins,All,Without Scoring,354,0.716603,0.213054,,,,
+Wins,All,Without Strength,354,0.490140,0.262989,,,,
+Wins,All,Without Timing,354,0.725827,0.207957,,,,
+Wins,All,Without Turnover,354,0.719784,0.214156,,,,
+Wins,All,Without Franchise,354,0.756361,0.202057,,,,
+Wins,Isolated,Baseline,202,0.500000,0.245613,,,,
+Wins,Isolated,Scoring,202,0.483266,0.247829,0.398897,0.571215,0.003405,0.026947
+Wins,Isolated,Strength,202,0.743915,0.202266,0.683854,0.798823,0.147524,0.342820
+Wins,Isolated,Timing,202,0.530426,0.245210,0.463695,0.594101,-0.017190,0.026714
+Wins,Isolated,Turnover,202,0.494929,0.248774,0.429868,0.580529,0.007999,0.035658
+Wins,Isolated,Franchise,202,0.418357,0.258616,0.328246,0.514101,-0.078988,-0.001282
+Wins,Isolated,All,202,0.699797,0.211874,0.638491,0.766047,-0.073016,-0.013685
+Wins,Isolated,Without Scoring,202,0.685598,0.216173,,,,
+Wins,Isolated,Without Strength,202,0.453347,0.261050,,,,
+Wins,Isolated,Without Timing,202,0.694726,0.211444,,,,
+Wins,Isolated,Without Turnover,202,0.680527,0.216685,,,,
+Wins,Isolated,Without Franchise,202,0.743408,0.198699,,,,
+Wins,Known scoring,Baseline,315,0.500000,0.249334,,,,
+Wins,Known scoring,Scoring,315,0.506986,0.248958,,,,
+Wins,Known scoring,Strength,315,0.746906,0.206467,,,,
+Wins,Known scoring,Timing,315,0.497006,0.250970,,,,
+Wins,Known scoring,Turnover,315,0.491417,0.250590,,,,
+Wins,Known scoring,Franchise,315,0.459681,0.258281,,,,
+Wins,Known scoring,All,315,0.712974,0.212757,,,,
+Wins,Known scoring,Without Scoring,315,0.699002,0.218932,,,,
+Wins,Known scoring,Without Strength,315,0.486228,0.260068,,,,
+Wins,Known scoring,Without Timing,315,0.716567,0.210529,,,,
+Wins,Known scoring,Without Turnover,315,0.707784,0.215752,,,,
+Wins,Known scoring,Without Franchise,315,0.751297,0.203137,,,,
