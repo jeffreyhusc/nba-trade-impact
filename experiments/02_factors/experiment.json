@@ -4,7 +4,7 @@
     "factors.py"
   ],
   "modules": [
-    "factors.py"
+    "experiments/02_factors/factors.py"
   ],
   "inputs": [
     "data/history/games.csv",

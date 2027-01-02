@@ -20,7 +20,7 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Fit separate logistic regressions for scoring, recent team strength, timing, player turnover and franchise. Use the ten-game windows to flag overlapping trades for sensitivity checks.
 
-Scripts in execution order → [factors.py](../../factors.py)
+Scripts in execution order → [factors.py](factors.py)
 
 ## Input data
 
