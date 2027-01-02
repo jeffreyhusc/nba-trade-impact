@@ -4,9 +4,9 @@
 
 ## Use
 
-After running the project through V3, run `python3 dynamic.py` and `python3 dynamic_plot.py`. The saved probability models also work without rerunning earlier stages. Run `python3 trade_update.py 2 -4 12 7 3 -4` from the project root to try six illustrative final margins. Replace them with team points minus opponent points for each completed regular-season game strictly after the trade date, through game 19. Use one team at a time. With no games the model uses the historical success rate.
+After running the project through V3, run `python3 experiments/08_forecasting/dynamic.py` and `python3 experiments/08_forecasting/dynamic_plot.py`. The saved probability models also work without rerunning earlier stages. Run `python3 experiments/08_forecasting/trade_update.py 2 -4 12 7 3 -4` from the project root to try six illustrative final margins. Replace them with team points minus opponent points for each completed regular-season game strictly after the trade date, through game 19. Use one team at a time. With no games the model uses the historical success rate.
 
-In Python use `dynamic.predict_margin(margins, target="future10")`. To use trade-day context with the adjusted margin model, call `dynamic.update(context, margins, target)` with a dictionary containing the six named inputs in [baseline.csv](baseline.csv). For the full model, use `dynamic.forecast(frame, target, model="dynamic")` with columns following [checkpoints.csv](checkpoints.csv). Final coefficients in [model.csv](model.csv) use all 464 eligible training and test dates through 2024–25, in original feature units. Use [held-out forecasts](predictions.csv) to study historical trades.
+In Python, start in `experiments/08_forecasting/`, run `import dynamic`, then use `dynamic.predict_margin(margins, target="future10")`. To use trade-day context with the adjusted margin model, call `dynamic.update(context, margins, target)` with a dictionary containing the six named inputs in [baseline.csv](baseline.csv). For the full model, use `dynamic.forecast(frame, target, model="dynamic")` with columns following [checkpoints.csv](checkpoints.csv). Final coefficients in [model.csv](model.csv) use all 464 eligible training and test dates through 2024–25, in original feature units. Use [held-out forecasts](predictions.csv) to study historical trades.
 
 ## Outcomes
 
