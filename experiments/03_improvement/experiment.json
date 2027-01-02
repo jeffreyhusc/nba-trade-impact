@@ -1,0 +1,24 @@
+{
+  "question": "Can player production and roster fit improve predictions?",
+  "steps": [
+    "advanced.py"
+  ],
+  "modules": [
+    "advanced.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/moves.csv",
+    "data/history/trade_windows.csv",
+    "data/history/player_games.csv.gz",
+    "reports/predictions.csv"
+  ],
+  "outputs": [
+    "reports/advanced_scores.csv",
+    "reports/advanced_features.csv",
+    "reports/advanced_predictions.csv",
+    "reports/advanced_seasons.csv",
+    "reports/player_snapshots.csv",
+    "reports/advanced_auc.png"
+  ]
+}
