@@ -1,0 +1,22 @@
+{
+  "question": "Which of five trade factors predicts improvement?",
+  "steps": [
+    "factors.py"
+  ],
+  "modules": [
+    "factors.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "data/history/trade_windows.csv",
+    "reports/windows.csv"
+  ],
+  "outputs": [
+    "reports/factor_scores.csv",
+    "reports/factor_groups.csv",
+    "reports/predictions.csv",
+    "reports/comparisons.csv",
+    "reports/five-factors.png"
+  ]
+}
