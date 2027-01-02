@@ -20,7 +20,9 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Compare average point differential over 5, 10 and 20 games on each side of a trade. Exclude the transaction date. Repeat after excluding other nearby transactions.
 
-Scripts in execution order → [eda.py](../../eda.py)
+Scripts in execution order → [eda.py](eda.py)
+
+[collect.py](collect.py) builds the single-season pilot. [history.py](history.py) collects the historical tables. Both are optional when using the bundled data.
 
 ## Input data
 

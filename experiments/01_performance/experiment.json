@@ -4,7 +4,7 @@
     "eda.py"
   ],
   "modules": [
-    "eda.py"
+    "experiments/01_performance/eda.py"
   ],
   "inputs": [
     "data/history/games.csv",
