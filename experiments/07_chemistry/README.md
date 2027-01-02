@@ -20,7 +20,9 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Rebuild eight trade-day features from validated five-player stints. Compare ridge models with and without lineup continuity and prior teammate experience. The saved phase outcomes check label consistency.
 
-Scripts in execution order → [chemistry.py](../../chemistry.py) → [chemistry_plot.py](../../chemistry_plot.py)
+Scripts in execution order → [chemistry.py](chemistry.py) → [chemistry_plot.py](chemistry_plot.py)
+
+[lineups.py](lineups.py) reconstructs stints from raw play-by-play. The independent run uses the bundled validated stints.
 
 ## Input data
 
