@@ -1,0 +1,35 @@
+{
+  "question": "Does prior court time help predict performance?",
+  "steps": [
+    "chemistry.py",
+    "chemistry_plot.py"
+  ],
+  "modules": [
+    "chemistry.py",
+    "chemistry_plot.py",
+    "advanced.py",
+    "excess.py",
+    "archetypes.py",
+    "lineups.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "reports/v2/players.csv",
+    "reports/v2/controls.csv",
+    "reports/archetypes/assignments.csv",
+    "reports/archetypes/windows.csv",
+    "reports/v3/lineups.csv.gz"
+  ],
+  "outputs": [
+    "reports/v3/chemistry.csv",
+    "reports/v3/comparison.png",
+    "reports/v3/inputs.csv",
+    "reports/v3/metrics.csv",
+    "reports/v3/model.csv",
+    "reports/v3/observed_overlap.csv",
+    "reports/v3/pair_history.csv",
+    "reports/v3/predictions.csv",
+    "reports/v3/yearly.csv"
+  ]
+}
