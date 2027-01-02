@@ -1,0 +1,38 @@
+{
+  "question": "Do teams beat a no-trade forecast?",
+  "steps": [
+    "excess.py",
+    "excess_plot.py"
+  ],
+  "modules": [
+    "excess.py",
+    "excess_plot.py",
+    "advanced.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "data/history/trade_windows.csv",
+    "data/history/player_games.csv.gz",
+    "data/history/trade_bios.csv",
+    "reports/advanced_features.csv",
+    "reports/advanced_predictions.csv",
+    "reports/player_snapshots.csv"
+  ],
+  "outputs": [
+    "reports/v2/baseline_check.csv",
+    "reports/v2/coefficients.csv",
+    "reports/v2/controls.csv",
+    "reports/v2/estimates.csv",
+    "reports/v2/excess.png",
+    "reports/v2/features_and_targets.csv",
+    "reports/v2/matched.csv",
+    "reports/v2/metrics.csv",
+    "reports/v2/packages.csv",
+    "reports/v2/players.csv",
+    "reports/v2/predictions.csv",
+    "reports/v2/raw_auc.csv",
+    "reports/v2/season_results.csv",
+    "reports/v2/targets.csv"
+  ]
+}
