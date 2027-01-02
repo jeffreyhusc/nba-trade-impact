@@ -20,7 +20,7 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Fit K-means on the first five seasons without outcomes. Compare four groups in later seasons across games 1–5, 6–10 and 11–20. Track newcomer appearances separately.
 
-Scripts in execution order → [archetypes.py](../../archetypes.py) → [familiarity.py](../../familiarity.py) → [archetype_plots.py](../../archetype_plots.py)
+Scripts in execution order → [archetypes.py](archetypes.py) → [familiarity.py](familiarity.py) → [archetype_plots.py](archetype_plots.py)
 
 ## Input data
 
