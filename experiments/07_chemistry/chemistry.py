@@ -6,6 +6,14 @@ import pandas as pd
 from sklearn.linear_model import Ridge
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
+
+import sys
+from pathlib import Path
+
+# Make sibling experiments available when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "05_excess"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "06_archetypes"))
+
 from lineups import CACHE, DEST
 from excess import DATA, KEY, OUT, MODELS, auc, interval
 from archetypes import windows, PHASES

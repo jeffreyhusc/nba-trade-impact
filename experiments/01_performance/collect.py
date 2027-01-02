@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
 
-DATA = Path(__file__).resolve().parent / "data"
+DATA = Path(__file__).resolve().parents[2] / "data"
 RAW = DATA / "raw" / "2025"
 ALIASES = {"BRK": "BKN", "CHO": "CHA", "PHO": "PHX"}
 MONTHS = "october november december january february march april".split()

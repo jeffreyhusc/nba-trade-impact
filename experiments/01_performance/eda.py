@@ -7,7 +7,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[2]
 data = root / "data/history"
 out = root / "reports"
 out.mkdir(exist_ok=True)

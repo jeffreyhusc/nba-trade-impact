@@ -5,6 +5,14 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from scipy.special import expit
+
+import sys
+from pathlib import Path
+
+# Make sibling experiments available when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "06_archetypes"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "07_chemistry"))
+
 from archetypes import windows
 from chemistry import FEATURES, DATA, KEY, OUT, DEST
 

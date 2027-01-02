@@ -20,7 +20,7 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Refit V1 each season and average the contributions of seven inputs over all 128 subsets. Check that each explanation sums to the saved probability.
 
-Scripts in execution order → [interpret.py](../../interpret.py)
+Scripts in execution order → [interpret.py](interpret.py)
 
 ## Input data
 

@@ -4,8 +4,8 @@
     "interpret.py"
   ],
   "modules": [
-    "interpret.py",
-    "advanced.py"
+    "experiments/04_shap/interpret.py",
+    "experiments/03_improvement/advanced.py"
   ],
   "inputs": [
     "data/history/games.csv",

@@ -20,7 +20,7 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Fit ridge regression on historical windows without trades. Subtract the expected scoring margin from the actual margin, then predict that difference using team and trade features.
 
-Scripts in execution order → [excess.py](../../excess.py) → [excess_plot.py](../../excess_plot.py)
+Scripts in execution order → [excess.py](excess.py) → [excess_plot.py](excess_plot.py)
 
 ## Input data
 

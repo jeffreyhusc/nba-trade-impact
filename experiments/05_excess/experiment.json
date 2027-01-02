@@ -5,9 +5,9 @@
     "excess_plot.py"
   ],
   "modules": [
-    "excess.py",
-    "excess_plot.py",
-    "advanced.py"
+    "experiments/05_excess/excess.py",
+    "experiments/05_excess/excess_plot.py",
+    "experiments/03_improvement/advanced.py"
   ],
   "inputs": [
     "data/history/games.csv",

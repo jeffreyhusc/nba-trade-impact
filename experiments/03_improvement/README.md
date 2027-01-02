@@ -20,7 +20,7 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Build player snapshots strictly before the trade. Compare regularized logistic regression, random forests and gradient boosting. The earlier predictions file checks the benchmark on the same teams.
 
-Scripts in execution order → [advanced.py](../../advanced.py)
+Scripts in execution order → [advanced.py](advanced.py)
 
 ## Input data
 

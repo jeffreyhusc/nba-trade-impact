@@ -6,7 +6,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import brier_score_loss
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[2]
 out = root / "reports"
 data = root / "data/history"
 w = pd.read_csv(data / "trade_windows.csv")

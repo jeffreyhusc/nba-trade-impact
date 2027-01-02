@@ -9,7 +9,7 @@ import unicodedata
 import pandas as pd
 from bs4 import BeautifulSoup
 
-ROOT = Path(__file__).resolve().parent / "data"
+ROOT = Path(__file__).resolve().parents[2] / "data"
 RAW = ROOT / "raw/history"
 OUT = ROOT / "history"
 YEARS = range(2011, 2026)

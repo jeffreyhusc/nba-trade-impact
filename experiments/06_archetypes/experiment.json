@@ -6,11 +6,11 @@
     "archetype_plots.py"
   ],
   "modules": [
-    "archetypes.py",
-    "familiarity.py",
-    "archetype_plots.py",
-    "advanced.py",
-    "excess.py"
+    "experiments/06_archetypes/archetypes.py",
+    "experiments/06_archetypes/familiarity.py",
+    "experiments/06_archetypes/archetype_plots.py",
+    "experiments/03_improvement/advanced.py",
+    "experiments/05_excess/excess.py"
   ],
   "inputs": [
     "data/history/games.csv",

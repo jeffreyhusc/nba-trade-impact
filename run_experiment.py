@@ -23,6 +23,7 @@ def run(folder):
         work = Path(tmp)
         (work / "reports").mkdir()
         for script in spec["modules"]:
+            (work / script).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / script, work / script)
         for name in spec["inputs"]:
             path = work / name
@@ -34,7 +35,8 @@ def run(folder):
         env = dict(os.environ, MPLBACKEND="Agg", MPLCONFIGDIR=str(work / ".mpl"),
                    OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
         for script in spec["steps"]:
-            subprocess.run([sys.executable, script], cwd=work, env=env, check=True)
+            entry = work / folder.relative_to(ROOT) / script
+            subprocess.run([sys.executable, str(entry)], cwd=work, env=env, check=True)
         for name in spec["outputs"]:
             path = work / name
             if name in spec["inputs"] or not path.is_file() or not path.stat().st_size:

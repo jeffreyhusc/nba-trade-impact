@@ -31,6 +31,8 @@ V2 uses the original combined input list, including skill match and usage fit. V
 
 ```python
 import pandas as pd
+import sys
+sys.path.insert(0, "experiments/07_chemistry")
 from chemistry import forecast
 future = pd.read_csv("future_trade_features.csv")
 excess_by_horizon = forecast(future)

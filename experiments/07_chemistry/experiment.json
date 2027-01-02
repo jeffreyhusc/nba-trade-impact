@@ -5,12 +5,12 @@
     "chemistry_plot.py"
   ],
   "modules": [
-    "chemistry.py",
-    "chemistry_plot.py",
-    "advanced.py",
-    "excess.py",
-    "archetypes.py",
-    "lineups.py"
+    "experiments/07_chemistry/chemistry.py",
+    "experiments/07_chemistry/chemistry_plot.py",
+    "experiments/03_improvement/advanced.py",
+    "experiments/05_excess/excess.py",
+    "experiments/06_archetypes/archetypes.py",
+    "experiments/07_chemistry/lineups.py"
   ],
   "inputs": [
     "data/history/games.csv",

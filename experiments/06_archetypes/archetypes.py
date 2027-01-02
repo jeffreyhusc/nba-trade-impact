@@ -6,6 +6,13 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import silhouette_score, adjusted_rand_score
 from sklearn.pipeline import make_pipeline
 from sklearn.linear_model import Ridge
+
+import sys
+from pathlib import Path
+
+# Make sibling experiments available when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "05_excess"))
+
 from excess import DEST, BASE, KEY, DATA, OUT
 from threadpoolctl import threadpool_limits
 

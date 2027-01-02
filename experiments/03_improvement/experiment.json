@@ -4,7 +4,7 @@
     "advanced.py"
   ],
   "modules": [
-    "advanced.py"
+    "experiments/03_improvement/advanced.py"
   ],
   "inputs": [
     "data/history/games.csv",

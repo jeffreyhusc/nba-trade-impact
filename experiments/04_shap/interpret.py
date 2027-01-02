@@ -5,6 +5,13 @@ import pandas as pd
 from scipy.special import expit
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
+
+import sys
+from pathlib import Path
+
+# Make sibling experiments available when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "03_improvement"))
+
 from advanced import COMPACT as F, KEY, DATA, OUT
 
 LABEL = dict(

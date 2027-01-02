@@ -6,6 +6,12 @@ from sklearn.linear_model import Ridge
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.metrics import roc_auc_score
+
+import sys
+
+# Make sibling experiments available when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "03_improvement"))
+
 from advanced import DATA, OUT, KEY
 
 DEST = OUT / "v2"
