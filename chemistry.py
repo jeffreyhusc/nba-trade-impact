@@ -28,13 +28,16 @@ def collect():
     games = pd.read_csv(DATA / "games.csv").sort_values("date")
     units = defaultdict(list)
     byday = defaultdict(list)
-    frames = []
-    for year in range(2011, 2026):
-        f = pd.read_csv(CACHE / f"stints{year}.csv.gz")
-        assert (f.start > f.end).all()
-        frames.append(f)
-    stints = pd.concat(frames, ignore_index=True)
-    stints.to_csv(DEST / "lineups.csv.gz", index=False)
+    yearly = [CACHE / f"stints{year}.csv.gz" for year in range(2011, 2026)]
+    archive = DEST / "lineups.csv.gz"
+    if all(path.exists() for path in yearly):
+        stints = pd.concat(map(pd.read_csv, yearly), ignore_index=True)
+        stints.to_csv(archive, index=False)
+    else:
+        # The published snapshot already contains all validated seasons.
+        stints = pd.read_csv(archive)
+    assert (stints.start > stints.end).all()
+    assert set(games.loc[games.gameId.isin(stints.gameId), "season"]) == set(range(2011, 2026))
     dates = games.set_index("gameId").date.to_dict()
     for gid, team, q, start, end, *ids in stints.itertuples(index=False, name=None):
         assert len(set(ids)) == 5

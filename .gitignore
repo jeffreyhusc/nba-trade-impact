@@ -6,3 +6,4 @@ __pycache__/
 .env.*
 *.py[cod]
 data/history/player_games.csv
+experiments/*/runs/
