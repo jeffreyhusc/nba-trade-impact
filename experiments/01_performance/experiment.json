@@ -1,0 +1,19 @@
+{
+  "question": "How do teams perform before and after trades?",
+  "steps": [
+    "eda.py"
+  ],
+  "modules": [
+    "eda.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "data/history/trade_windows.csv"
+  ],
+  "outputs": [
+    "reports/summary.csv",
+    "reports/windows.csv",
+    "reports/trade-impact.png"
+  ]
+}
