@@ -6,18 +6,44 @@ The first useful signal appeared after **six games**. Average scoring margin thr
 
 ![Forecast performance by number of games observed](reports/dynamic/forecast_curve.png)
 
-## Try a forecast
+## Experiments
 
-Use Python 3 and run these commands from the repository root.
+Pick any experiment. Each folder links its source code, input tables, published results and charts. **Start with 03** to reproduce the 0.764 ROC-AUC result, or **08** to study when a forecast becomes useful.
+
+| Experiment | Research question | Run from the project root |
+|---|---|---|
+| [01 · Before and after](experiments/01_performance/) | How do teams perform before and after trades? | `python run_experiment.py 01` |
+| [02 · Five predictors](experiments/02_factors/) | Which of five trade factors predicts improvement? | `python run_experiment.py 02` |
+| [03 · V1 · Predicting improvement](experiments/03_improvement/) | Can player production and roster fit improve predictions? | `python run_experiment.py 03` |
+| [04 · Explaining predictions with SHAP](experiments/04_shap/) | Why did the model make each prediction? | `python run_experiment.py 04` |
+| [05 · V2 · Performance above expectations](experiments/05_excess/) | Do teams beat a no-trade forecast? | `python run_experiment.py 05` |
+| [06 · Trade types and player adjustment](experiments/06_archetypes/) | Which trade types outperform expectations? | `python run_experiment.py 06` |
+| [07 · V3 · Lineup chemistry](experiments/07_chemistry/) | Does prior court time help predict performance? | `python run_experiment.py 07` |
+| [08 · V4 · Game-by-game forecasts](experiments/08_forecasting/) | How soon can we forecast games 11–20? | `python run_experiment.py 08` |
+
+## Setup
+
+Clone the entire repository once. Shared data lives in [data/history](data/history/) and saved intermediate tables live in [reports](reports/). No API keys, manual extraction or earlier runs are required. Use Python 3.9–3.12.
 
 ```bash
+git clone https://github.com/jeffreyhusc/nba-trade-impact.git
+cd nba-trade-impact
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python trade_update.py 2 -4 12 7 3 -4
+python run_experiment.py
+python run_experiment.py 03
 ```
 
-Each number is the team's final score minus its opponent's score, in order, starting with the first regular-season game after the trade date. These six example games give a **52.3%** chance of beating expectations in games 11–20. The saved model works offline.
+On Windows, activate with `.venv\Scripts\activate`. The last command runs only experiment 03. You can also enter any experiment folder and run `python run.py`.
+
+Each successful run creates `experiments/<experiment>/runs/<timestamp>/` with separate **inputs/** and **outputs/** folders. The runner reads the files declared in each `experiment.json` and never replaces the published tables. For example, compare your new `outputs/advanced_scores.csv` with the [published scores](reports/advanced_scores.csv). Results may vary slightly by library version.
+
+Individual runs always use the shared snapshots. To propagate changed inputs across experiments, follow the [full rebuild](#reproduce-the-results) instead.
+
+## Try a forecast
+
+To score six example games with the saved model, run `python trade_update.py 2 -4 12 7 3 -4` after setup. Each number is the team's final score minus its opponent's score, starting with the first game after the trade. The estimated probability of beating expectations in games 11–20 is **52.3%**.
 
 ## Study design
 
