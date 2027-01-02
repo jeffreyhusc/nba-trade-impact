@@ -14,7 +14,7 @@ Predict margin_change (post minus pre average scoring margin in points per game)
 
 ## Sources and checks
 
-Run `python3 history.py` from the project root with the dependencies in requirements.txt and curl. It caches inputs under data/raw/history. The underlying public datasets can change.
+Run `python3 experiments/01_performance/history.py` from the project root with the dependencies in requirements.txt and curl. It caches inputs under data/raw/history. The underlying public datasets can change.
 
 - [Historical NBA data and player box scores](https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores) supplies Games.csv and PlayerStatistics.csv. Regular-season NBA game IDs select games. Checks include expected game totals per season, unique keys, both teams' scoring totals and comparison with the 2024–25 pilot schedule.
 - [Basketball Reference transactions](https://www.basketball-reference.com/leagues/NBA_2025_transactions.html) for each ending year supply trades. Excludes players listed only as later draft selections and the voided January 2022 Detroit–Denver trade. The Fox–LaVine trade is dated February 3, 2025 here versus February 2 in the NBA tracker pilot, changing three team-date keys.
