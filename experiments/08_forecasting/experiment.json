@@ -1,0 +1,36 @@
+{
+  "question": "How soon can we forecast games 11\u201320?",
+  "steps": [
+    "dynamic.py",
+    "dynamic_plot.py"
+  ],
+  "modules": [
+    "dynamic.py",
+    "dynamic_plot.py",
+    "advanced.py",
+    "excess.py",
+    "archetypes.py",
+    "lineups.py",
+    "chemistry.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "data/history/player_games.csv.gz",
+    "reports/v2/players.csv",
+    "reports/v2/controls.csv",
+    "reports/archetypes/assignments.csv",
+    "reports/v3/inputs.csv",
+    "reports/v3/lineups.csv.gz"
+  ],
+  "outputs": [
+    "reports/dynamic/baseline.csv",
+    "reports/dynamic/checkpoints.csv",
+    "reports/dynamic/forecast_curve.png",
+    "reports/dynamic/model.csv",
+    "reports/dynamic/outcomes.csv",
+    "reports/dynamic/predictions.csv",
+    "reports/dynamic/scores.csv",
+    "reports/dynamic/seasons.csv"
+  ]
+}
