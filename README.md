@@ -8,7 +8,7 @@ The first useful signal appeared after **six games**. Average scoring margin thr
 
 ## Experiments
 
-Pick any experiment. Each folder links its source code, input tables, published results and charts. **Start with 03** to reproduce the 0.764 ROC-AUC result, or **08** to study when a forecast becomes useful.
+Pick any experiment. Each folder contains its Python scripts, run instructions and links to its input tables, published results and charts. **Start with 03** to reproduce the 0.764 ROC-AUC result, or **08** to study when a forecast becomes useful.
 
 | Experiment | Research question | Run from the project root |
 |---|---|---|
@@ -43,7 +43,7 @@ Individual runs always use the shared snapshots. To propagate changed inputs acr
 
 ## Try a forecast
 
-To score six example games with the saved model, run `python trade_update.py 2 -4 12 7 3 -4` after setup. Each number is the team's final score minus its opponent's score, starting with the first game after the trade. The estimated probability of beating expectations in games 11–20 is **52.3%**.
+To score six example games with the saved model, run `python experiments/08_forecasting/trade_update.py 2 -4 12 7 3 -4` after setup. Each number is the team's final score minus its opponent's score, starting with the first game after the trade. The estimated probability of beating expectations in games 11–20 is **52.3%**.
 
 ## Study design
 
@@ -66,20 +66,20 @@ The player game log is compressed. Extract it once before running the analysis s
 
 ```bash
 gzip -dk data/history/player_games.csv.gz
-python eda.py
-python factors.py
-python advanced.py
-python interpret.py
-python excess.py
-python excess_plot.py
-python archetypes.py
-python familiarity.py
-python archetype_plots.py
-python lineups.py
-python chemistry.py
-python chemistry_plot.py
-python dynamic.py
-python dynamic_plot.py
+python experiments/01_performance/eda.py
+python experiments/02_factors/factors.py
+python experiments/03_improvement/advanced.py
+python experiments/04_shap/interpret.py
+python experiments/05_excess/excess.py
+python experiments/05_excess/excess_plot.py
+python experiments/06_archetypes/archetypes.py
+python experiments/06_archetypes/familiarity.py
+python experiments/06_archetypes/archetype_plots.py
+python experiments/07_chemistry/lineups.py
+python experiments/07_chemistry/chemistry.py
+python experiments/07_chemistry/chemistry_plot.py
+python experiments/08_forecasting/dynamic.py
+python experiments/08_forecasting/dynamic_plot.py
 ```
 
-To collect the historical tables from their sources instead of extracting the bundled log, run `python history.py`. The earlier single-season pilot uses `python collect.py`.
+To collect the historical tables from their sources instead of extracting the bundled log, run `python experiments/01_performance/history.py`. The earlier single-season pilot uses `python experiments/01_performance/collect.py`.
