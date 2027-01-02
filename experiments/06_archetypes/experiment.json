@@ -1,0 +1,39 @@
+{
+  "question": "Which trade types outperform expectations?",
+  "steps": [
+    "archetypes.py",
+    "familiarity.py",
+    "archetype_plots.py"
+  ],
+  "modules": [
+    "archetypes.py",
+    "familiarity.py",
+    "archetype_plots.py",
+    "advanced.py",
+    "excess.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/deals.csv",
+    "data/history/trade_windows.csv",
+    "data/history/player_games.csv.gz",
+    "reports/v2/players.csv",
+    "reports/v2/features_and_targets.csv",
+    "reports/v2/controls.csv"
+  ],
+  "outputs": [
+    "reports/archetypes/adjustment.png",
+    "reports/archetypes/archetypes.png",
+    "reports/archetypes/arrivals.csv",
+    "reports/archetypes/assignments.csv",
+    "reports/archetypes/control_check.csv",
+    "reports/archetypes/profiles.csv",
+    "reports/archetypes/seasons.csv",
+    "reports/archetypes/selection.csv",
+    "reports/archetypes/shared_games.csv",
+    "reports/archetypes/shared_pairs.csv",
+    "reports/archetypes/shared_summary.csv",
+    "reports/archetypes/summary.csv",
+    "reports/archetypes/windows.csv"
+  ]
+}
