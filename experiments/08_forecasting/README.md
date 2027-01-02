@@ -20,7 +20,9 @@ From this folder, use `python run.py`. The runner copies the inputs into a tempo
 
 Train logistic models after each game. Compare average margin with adjusted performance and lineup features. For future10, every checkpoint predicts the same unseen games 11–20.
 
-Scripts in execution order → [dynamic.py](../../dynamic.py) → [dynamic_plot.py](../../dynamic_plot.py)
+Scripts in execution order → [dynamic.py](dynamic.py) → [dynamic_plot.py](dynamic_plot.py)
+
+Run `python trade_update.py 2 -4 12 7 3 -4` from this folder to score a sample using [the saved model](trade_update.py).
 
 ## Input data
 
