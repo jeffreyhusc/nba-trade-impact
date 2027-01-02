@@ -1,0 +1,25 @@
+{
+  "question": "Why did the model make each prediction?",
+  "steps": [
+    "interpret.py"
+  ],
+  "modules": [
+    "interpret.py",
+    "advanced.py"
+  ],
+  "inputs": [
+    "data/history/games.csv",
+    "data/history/trade_windows.csv",
+    "data/history/player_games.csv.gz",
+    "reports/advanced_features.csv",
+    "reports/advanced_predictions.csv"
+  ],
+  "outputs": [
+    "reports/shap_importance.csv",
+    "reports/shap_values.csv",
+    "reports/blockbusters.csv",
+    "reports/shap_summary.png",
+    "reports/blockbuster_shap.png",
+    "reports/butler_waterfall.png"
+  ]
+}
